@@ -17,6 +17,13 @@ How it works
   replaces the agent's square. Meta cannot use those links directly (PNG,
   redirects, odd sizes), so the run downloads it, makes a 1080x1080 JPEG in
   drafts/images/ and posts that.
+- The agent's own square (not an attachment) is re-hashed from whatever
+  bytes are on disk every time a post is due, so a file replaced in place
+  under its original filename - e.g. GitHub's web "Add files via upload",
+  which leaves the issue's download link untouched - is still picked up.
+  Each new or refreshed image is pushed to GitHub before Meta is asked to
+  fetch it, since Meta fetches the URL itself and a file that only exists
+  in this checkout 404s there.
 """
 from __future__ import annotations
 
@@ -26,6 +33,7 @@ import json
 import os
 import random
 import re
+import subprocess
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -145,6 +153,43 @@ def localise_image(post_id: str, url: str, http=None) -> str:
 
 def _image_for(pid: str, src: str, localise) -> str:
     return localise(pid, src) if needs_conversion(src) else src
+
+
+# a raw.githubusercontent.com link to this repo's own square image, as opposed
+# to a GitHub attachment link or anything already converted/hashed
+_OWN_RAW = re.compile(r"^https://raw\.githubusercontent\.com/[^/]+/[^/]+/[^/]+/(drafts/images/\S+)$")
+
+
+def _own_image_path(url: str) -> str | None:
+    """The repo-relative path if `url` is this repo's own raw.githubusercontent.com
+    link under drafts/images/ (the agent's un-hashed "1st fetch" square), so it
+    can be re-read straight off disk instead of trusted to still be fresh on
+    GitHub's raw CDN."""
+    m = _OWN_RAW.match(url or "")
+    return m.group(1) if m else None
+
+
+def _refresh_local_image(post_id: str, rel: str) -> str | None:
+    """Re-hash the agent's own square image from whatever bytes are on disk
+    right now, and return the raw URL of a copy saved under that content
+    hash. Doing this on every publish attempt (it's a local file read, not a
+    network call) means a file replaced in place under its original,
+    unchanged filename - e.g. a manual "Add files via upload" on GitHub,
+    rather than the documented issue-attachment swap - is still picked up:
+    the issue's own download link never changes, so that was previously the
+    one way to swap an image that went completely undetected. Returns None
+    if the file is not present in this checkout."""
+    from .review import image_urls
+
+    src = ROOT / rel
+    if not src.exists():
+        return None
+    digest = hashlib.sha1(src.read_bytes()).hexdigest()[:8]
+    out_rel = f"drafts/images/{post_id}-r{digest}.jpg"
+    out = ROOT / out_rel
+    if not out.exists():
+        out.write_bytes(src.read_bytes())
+    return image_urls(out_rel)[1]
 
 
 # ---------------------------------------------------------------- state and slots
@@ -395,8 +440,13 @@ def manual_steps(post: dict, cfg: dict, owner: str = "") -> str:
 
 
 def run_due(now: datetime, cfg: dict, queue: list[dict], published: dict,
-            gh: GitHub, meta: Meta, ig_id: str, owner: str = "") -> None:
-    """Publish every queued post whose slot has come. Mutates queue/published."""
+            gh: GitHub, meta: Meta, ig_id: str, owner: str = "",
+            push=None) -> None:
+    """Publish every queued post whose slot has come. Mutates queue/published.
+    `push` is called right after a new or refreshed image file is written to
+    drafts/images/, before that image's URL is handed to Meta - Meta fetches
+    the URL itself, and a file that exists only in this checkout, not yet on
+    GitHub, fails with "Missing or invalid image file"."""
     page_id = cfg["facebook_page_id"]
     for q in sorted([q for q in queue if datetime.fromisoformat(q["slot"]) <= now],
                     key=lambda q: q["slot"]):
@@ -405,12 +455,24 @@ def run_due(now: datetime, cfg: dict, queue: list[dict], published: dict,
         if not post or not post["checked"]:
             queue.remove(q)
             continue
+        own_rel = _own_image_path(post["image_url"])
+        if own_rel:
+            fresh = _refresh_local_image(pid, own_rel)
+            if fresh and fresh != q.get("image_url"):
+                post["image_url"], q["image_url"] = fresh, fresh
+                if push:
+                    push()
+            elif fresh:
+                post["image_url"] = fresh
         # the converted JPEG made at queue time, unless the issue now points elsewhere
-        if q.get("image_url") and post["image_url"] == q.get("image_src"):
+        elif q.get("image_url") and post["image_url"] == q.get("image_src"):
             post["image_url"] = q["image_url"]
         elif post["image_url"] and needs_conversion(post["image_url"]):
             try:
                 post["image_url"] = localise_image(pid, post["image_url"])
+                q["image_url"] = post["image_url"]
+                if push:
+                    push()
             except Exception as exc:
                 print(f"[publish] {pid}: image conversion failed: {exc}")
         rec = published.setdefault(pid, {"issue": issue, "title": post["title"], "attempts": {}})
@@ -448,6 +510,30 @@ def run_due(now: datetime, cfg: dict, queue: list[dict], published: dict,
                     text += "\n\n" + steps
         if text:
             gh.comment(issue, text)
+
+
+def _push_images() -> None:
+    """Commit and push whatever is new or changed under drafts/images right
+    now. localise_image() and _refresh_local_image() only write to this
+    checkout; Meta's Graph API fetches the image URL itself, straight from
+    GitHub, so a file that exists only here still 404s there. Safe to call
+    often - it is a no-op when nothing under drafts/images changed, and the
+    workflow's own end-of-run commit (tools/save_state.py) still runs after
+    this one to pick up state/."""
+    if str(ROOT) not in sys.path:
+        sys.path.insert(0, str(ROOT))
+    from tools.save_state import save as save_files
+
+    prev = Path.cwd()
+    try:
+        os.chdir(ROOT)
+        subprocess.run(["git", "config", "user.name", "geoawesome-social-agent"], check=False)
+        subprocess.run(["git", "config", "user.email", "actions@users.noreply.github.com"], check=False)
+        save_files(f"Publish image(s) {datetime.now(timezone.utc):%FT%H%M}", ["drafts/images"])
+    except Exception as exc:
+        print(f"[publish] could not push new image(s) ahead of posting: {exc}")
+    finally:
+        os.chdir(prev)
 
 
 def _ig_id(cfg: dict, meta: Meta) -> str:
@@ -495,6 +581,7 @@ def main() -> None:
         for i in gh.open_issues():
             sync(i["number"], i.get("body") or "", warn=False)
         _save(QUEUE, queue)
+        _push_images()  # anything just localised above must be live before run_due() posts it
 
     if not token:
         due = [q for q in queue if datetime.fromisoformat(q["slot"]) <= now]
@@ -516,7 +603,7 @@ def main() -> None:
         print(f"[publish] nothing due ({len(queue)} queued)")
         return
     run_due(now, cfg, queue, published, gh, meta, _ig_id(cfg, meta),
-            owner=os.environ.get("GITHUB_REPOSITORY_OWNER", ""))
+            owner=os.environ.get("GITHUB_REPOSITORY_OWNER", ""), push=_push_images)
     _save(QUEUE, queue)
     _save(PUBLISHED, published)
 

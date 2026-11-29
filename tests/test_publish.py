@@ -337,6 +337,56 @@ def test_localise_image_makes_square_jpeg(tmp_path, monkeypatch):
     assert im.format == "JPEG" and im.size == (1080, 1080)
 
 
+# ---------------------------------------------------------------- in-place image replacement
+
+
+def test_in_place_image_replacement_is_detected_and_repushed(tmp_path, monkeypatch):
+    """A file dropped onto drafts/images/<same name>.jpg (e.g. GitHub's web
+    "Add files via upload") never changes the issue's download-link text, so
+    this is the one replacement path enqueue()'s URL-text comparison cannot
+    see. run_due() must notice anyway by re-hashing the file's own bytes."""
+    monkeypatch.setenv("GITHUB_REPOSITORY", "o/r")
+    monkeypatch.setattr(publish, "ROOT", tmp_path)
+    img_dir = tmp_path / "drafts" / "images"
+    img_dir.mkdir(parents=True)
+    square = img_dir / "2026-10-18-1-post.jpg"
+    square.write_bytes(b"original bytes")
+
+    now = datetime(2026, 10, 18, 8, 0, tzinfo=timezone.utc)
+    queue, pub = [], {}
+    publish.enqueue(9, issue_body((True, False)), now, CFG, queue, pub)
+    later = datetime.fromisoformat(queue[0]["slot"])
+    gh = FakeGH(issue_body((True, False)))
+
+    class FailingMeta:
+        def __init__(self):
+            self.urls = []
+
+        def facebook_photo(self, page, url, cap):
+            self.urls.append(url)
+            raise publish.MetaError("simulated, keep retrying")
+
+        def instagram_photo(self, ig, url, cap, alt):
+            self.urls.append(url)
+            raise publish.MetaError("simulated, keep retrying")
+
+    meta = FailingMeta()
+    pushes = []
+    publish.run_due(later, CFG, queue, pub, gh, meta, "IG", push=lambda: pushes.append(1))
+    first_url = meta.urls[0]
+    assert "-r" in first_url and first_url.endswith(".jpg")
+    assert pushes == [1]                        # a new image: pushed once before posting
+
+    publish.run_due(later, CFG, queue, pub, gh, meta, "IG", push=lambda: pushes.append(1))
+    assert meta.urls[-1] == first_url            # unchanged bytes: same content-hashed URL reused
+    assert pushes == [1]                         # no new push needed
+
+    square.write_bytes(b"replaced bytes")        # in-place swap, same filename, issue untouched
+    publish.run_due(later, CFG, queue, pub, gh, meta, "IG", push=lambda: pushes.append(1))
+    assert meta.urls[-1] != first_url            # a freshly hashed URL is posted instead
+    assert pushes == [1, 1]                      # the new bytes are pushed again before posting
+
+
 # ---- slot order and weekday slots (20 Nov 2026)
 
 def test_best_first_takes_evening_before_morning_on_the_same_day():
