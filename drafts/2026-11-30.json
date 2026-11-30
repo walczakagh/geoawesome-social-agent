@@ -1,0 +1,430 @@
+[
+  {
+    "item": {
+      "id": "https://science.nasa.gov/?p=1523241",
+      "source_id": "nasa_eo",
+      "source_name": "NASA Earth Observatory",
+      "source_type": "eo_imagery",
+      "licence": "reuse",
+      "title": "Alpenglow Bathes Himalayas in Gold",
+      "link": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+      "published": "2026-11-30T05:01:00+00:00",
+      "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074.jpg?w=1440&h=960&fit=clip",
+      "credit_hint": "NASA Earth Observatory",
+      "source_tag": "@NASAEarth",
+      "page_text": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.\nWhen an astronaut aboard the International Space Station snapped this photograph of the Nepal-China border region, the station was rapidly approaching Earth’s terminator —the boundary between day and night.\nTaken on November 13, 2026, at 5:03 p.m. Nepal Standard Time (11:18 Universal Time), the image shows part of the Tibetan Plateau about 10 minutes before sunset. With the Sun only two degrees above the horizon, the astronaut captured the first stage of alpenglow , an optical phenomenon that caused the upper peaks of the central Himalaya to take on a golden glow even as the surrounding valleys darkened. In this rugged stretch of the range, some peaks rise 3,000 to 6,000 meters (10,000 to 20,000 feet) above nearby valley floors.\nAs the Sun approaches and dips below the horizon, light travels through longer stretches of the atmosphere, allowing gas molecules to preferentially scatter more of the shorter blue wavelengths, leaving longer yellow, orange, and red wavelengths to dominate. Though alpenglow also occurs on snow-free mountains, the snow accentuates the effect by reflecting more visible light than bare rock or vegetation would. As the Sun drops below the horizon, the yellows and golds typically give way to reds, pinks, and purples.\nAstronauts have captured alpenglow from orbit before. After photographing it over the Hindu Kush range in 2024, NASA astronaut Loral O’Hara noted that it is “just as magical from space as it is on Earth.”\nAccording to the American Meteorological Society , alpenglow is less common at sunrise than sunset, with evening displays favoring oranges and reds and morning displays featuring more pinks and purples. Astronauts on the space station have more opportunities to view twilight’s changing colors than people on Earth. Because the station completes an orbit around Earth approximately every 90 minutes and travels at about 28,000 kilometers (17,500 miles) per hour, astronauts typically witness 16 sunrises and 16 sunsets every 24 hours.\nAstronaut photograph ISS075-E-267074 was acquired on November 13, 2026, with an iPhone 17 Pro Max back triple camera using a focal length of 7 millimeters. It is provided by the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit at NASA Johnson Space Center. The image was taken by a member of the Expedition 75 crew . The image has been cropped and enhanced to improve contrast, and lens artifacts have been removed. The International Space Station Program supports the laboratory as part of the ISS National Lab to help astronauts take pictures of Earth that will be of the greatest value to scientists and the public, and to make those images freely available on the Internet. Additional images taken by astronauts and cosmonauts can be viewed at the NASA/JSC Gateway to Astronaut Photography of Earth . Story by Adam Voiland.\nStay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet.\nFor many astronauts, the spectacular sight of lightning stands out when looking back at Earth from the International Space Station.\nA bright lens of anorthosite, a rock type prevalent on the lunar surface, is cradled within sheared rocks in the…\nThe tilt in Earth's axis of rotation makes the apparent position of continents shift with the seasons in imagery from…\nSubscribe to the Earth Observatory and get the Earth in your inbox.\nNASA's Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery.\nOpen access to NASA’s archive of Earth science data",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074.jpg",
+          "label": ""
+        }
+      ],
+      "alt_images": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074.jpg?w=1440&h=960&fit=clip",
+          "label": ""
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074_lrg.jpg?w=150&h=150&fit=clip",
+          "label": ""
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=1536&h=1406&fit=clip",
+          "label": ""
+        },
+        {
+          "url": "https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=1920&h=1920&fit=clip&crop=faces%2Cfocalpoint",
+          "label": ""
+        },
+        {
+          "url": "https://science.nasa.gov/wp-content/uploads/2023/10/biosphere-sea-2008-lrg.png?w=1536",
+          "label": ""
+        }
+      ],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "drafts/images/2026-11-30-1-alpenglow-bathes-himalayas-in-gold.jpg",
+      "image_note": "square crop, from 853px of source width"
+    },
+    "score": 8.0,
+    "why": "ISS photo of Himalayan peaks in alpenglow; Earth-from-space imagery with NASA credit.",
+    "draft": {
+      "worth_posting": true,
+      "skip_reason": "",
+      "what_it_shows": "An astronaut photograph from the International Space Station of the Nepal-China border region (part of the Tibetan Plateau), taken on 13 November 2026 at 11:18 UTC, about 10 minutes before sunset. With the Sun two degrees above the horizon, the highest Himalayan peaks glow gold (first stage of alpenglow) while the valleys fall into shadow. Some peaks rise 3,000 to 6,000 m above nearby valley floors. The photo was taken with an iPhone 17 Pro Max (7 mm focal length), then cropped and enhanced for contrast, with lens artifacts removed.",
+      "uncertainties": [
+        "The page names no image credit; 'NASA Earth Observatory' is the fallback. The photograph is ISS075-E-267074 from the ISS Crew Earth Observations Facility, taken by an unnamed Expedition 75 crew member.",
+        "Image licence is not stated on the page (source type is marked reuse).",
+        "The square is a crop from a source only 853 px wide, so it will look soft at full size.",
+        "The source gives no exact location within the border region and no peak names.",
+        "The image is cropped and enhanced by NASA, so the colours are not raw camera output."
+      ],
+      "image_credit": "Image: NASA Earth Observatory",
+      "facebook": "Some of these peaks rise 3,000 to 6,000 metres above the valleys, and at sunset only their tops were still lit.\n\nTaken from the ISS on 13 November 2026, about 10 minutes before sunset, over the Nepal-China border region. With the Sun two degrees above the horizon, the upper peaks show the first stage of alpenglow, boosted by snow reflecting more light than bare rock. Shot on an iPhone 17 Pro Max, then cropped and enhanced.\n\nRead more: https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/\n\nImage: NASA Earth Observatory\n\n#Himalayas #Alpenglow #ISS #Astronaut #Geoawesome",
+      "instagram": "Ten minutes before sunset, an astronaut on the ISS caught the Himalayas glowing gold while the valleys went dark.\n\nThe Sun was only two degrees above the horizon over the Nepal-China border region on 13 November 2026. Snow on the highest peaks reflects more light than bare rock would, which accentuates the golden alpenglow. The photo was taken on an iPhone 17 Pro Max.\n\nFind out more: https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/\n\nImage: NASA Earth Observatory\n\n#Alpenglow #Himalayas #NASA #Astronaut #Geoawesome",
+      "x": "Alpenglow from orbit: the Himalaya lit gold with the Sun two degrees above the horizon, photographed from the ISS. Some peaks rise 3,000 to 6,000 m above the valleys.\nhttps://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/\nImage: NASA Earth Observatory\n#Himalayas #ISS #Alpenglow #Geoawesome",
+      "alt_text": "Astronaut photograph from orbit of snow-covered Himalayan peaks lit golden by low sunlight, with the surrounding valleys in dark shadow."
+    },
+    "problems": {},
+    "image_url": "https://raw.githubusercontent.com/walczakagh/geoawesome-social-agent/main/drafts/images/2026-11-30-1-alpenglow-bathes-himalayas-in-gold.jpg"
+  },
+  {
+    "item": {
+      "id": "https://www.youtube.com/shorts/UEorhf1wm7Q",
+      "source_id": "google_alerts_3",
+      "source_name": "Google Alerts #3",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "A giant bullseye in the Sahara, seen from space #Shorts - YouTube",
+      "link": "https://www.youtube.com/shorts/UEorhf1wm7Q",
+      "published": "2026-11-30T00:18:22+00:00",
+      "summary": "A giant bullseye in the Sahara, seen from space #Shorts ... This content isn't available. Skip video.",
+      "image_url": "https://i.ytimg.com/vi/UEorhf1wm7Q/hq720.jpg?sqp=-oaymwEdCJUDENAFSFXyq4qpAw8IARUAAIhCcAHAAQbQAQE=&rs=AOn4CLDwLOUio-cgSSb_YcYUSNstb7cE1A",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://i.ytimg.com/vi/UEorhf1wm7Q/hq720.jpg?sqp=-oaymwEdCJUDENAFSFXyq4qpAw8IARUAAIhCcAHAAQbQAQE=&rs=AOn4CLDwLOUio-cgSSb_YcYUSNstb7cE1A",
+          "label": ""
+        }
+      ],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "square crop, from 405px of source width (low resolution: upscaled, check sharpness)"
+    },
+    "score": 7.0,
+    "why": "Giant Sahara bullseye from orbit is a striking natural pattern; video short, editor often picks YouTube.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "The page holds only a title (video unavailable), with no credit, licence, sensor, date or place name, and the source is link_only with a 405px image, so a caption would need guesswork.",
+      "what_it_shows": "A YouTube Short titled 'A giant bullseye in the Sahara, seen from space'. The page text gives no sensor, date, location or colour explanation, and the video itself was not available.",
+      "uncertainties": [
+        "No image credit or channel name on the page",
+        "Image licence not stated, and the source's reuse policy is link_only",
+        "The feature is not named (the title suggests a circular structure in the Sahara, but the source does not say which)",
+        "No sensor, date or resolution given",
+        "Video content unavailable on the page, so what the frame shows cannot be checked",
+        "Image is only 405px wide and would be upscaled to 1080px"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://m.youtube.com/shorts/39MXmONq9O8",
+      "source_id": "google_alerts_3",
+      "source_name": "Google Alerts #3",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Every Fire Hotspot Seen From Space in One Day - YouTube",
+      "link": "https://m.youtube.com/shorts/39MXmONq9O8",
+      "published": "2026-11-29T19:27:13+00:00",
+      "summary": "Tap to unmute. Your browser can't play this video. Learn more · @TheSpaceQ. Subscribe. Every Fire Hotspot Seen From Space in One Day. 1. 0.",
+      "image_url": "https://i.ytimg.com/vi/39MXmONq9O8/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBHZgh9d61eU4v0LXQB6ACOqW6EIg",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://i.ytimg.com/vi/39MXmONq9O8/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBHZgh9d61eU4v0LXQB6ACOqW6EIg",
+          "label": ""
+        }
+      ],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "square crop, from 405px of source width (low resolution: upscaled, check sharpness)"
+    },
+    "score": 7.0,
+    "why": "Global fire hotspot map over one day is a vivid, disaster-related visual.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "YouTube Short with only a title: no sensor, date, creator credit or licence stated, the frame is a low-resolution video crop, and a caption could not be written without guessing.",
+      "what_it_shows": "A YouTube Short titled 'Every Fire Hotspot Seen From Space in One Day', apparently from a channel with the handle @TheSpaceQ. The page gives no data source, date, sensor or explanation of the colours. The still is a 405px-wide video frame.",
+      "uncertainties": [
+        "No image credit on the page; the channel handle @TheSpaceQ is the only attribution, and whether it is the creator or a re-uploader is unknown",
+        "Sensor or data source (for example which fire detection product) is not stated",
+        "Date of the observations is not stated",
+        "Meaning of the colours or dots is not stated",
+        "Licence not stated and the source is link_only, so reusing a frame needs checking",
+        "Image is upscaled from 405px width and will likely look soft at 1080x1080"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://www.youtube.com/shorts/bmyiKCPj9Gs",
+      "source_id": "google_alerts_3",
+      "source_name": "Google Alerts #3",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Great Salt Lake: Record High to Record Low, Seen from Space #Shorts - YouTube",
+      "link": "https://www.youtube.com/shorts/bmyiKCPj9Gs",
+      "published": "2026-11-29T14:24:16+00:00",
+      "summary": "Great Salt Lake: Record High to Record Low, Seen from Space #Shorts. Like. 0 ... Imagery: Landsat 5, Landsat 8/9 (NASA / USGS). Pink highlight ...",
+      "image_url": "https://i.ytimg.com/vi/bmyiKCPj9Gs/oardefault.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAa7okhoSokVwgD29fhuJGcfuMrRQ",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://i.ytimg.com/vi/bmyiKCPj9Gs/oardefault.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAa7okhoSokVwgD29fhuJGcfuMrRQ",
+          "label": ""
+        }
+      ],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "square crop, from 405px of source width (low resolution: upscaled, check sharpness)"
+    },
+    "score": 7.0,
+    "why": "Great Salt Lake record high to low from Landsat; drought story with clear before/after imagery.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "Source is a YouTube Short with no named creator, no dates or figures, an unexplained 'pink highlight', link-only reuse, and a 405px frame that would be upscaled.",
+      "what_it_shows": "A YouTube Short titled 'Great Salt Lake: Record High to Record Low, Seen from Space'. The page text credits the imagery to Landsat 5 and Landsat 8/9 (NASA / USGS) and mentions a 'pink highlight', but the text is cut off, so what it marks is not stated. No dates, lake levels or area figures are given.",
+      "uncertainties": [
+        "Reuse policy is link_only: the video frame should not be reposted as our own image without permission.",
+        "The channel or creator of the Short is not named, so there is no proper credit for the video itself.",
+        "Image licence is not stated on the page.",
+        "The pink highlight is not explained (shoreline? water extent? change area?).",
+        "The years of the record high and record low, and the lake level or area figures, are not given.",
+        "The frame is only 405px wide and would be upscaled to 1080px, so it will look soft.",
+        "If the editor wants to cover the topic, use a Landsat time-lapse from NASA or USGS directly, where the dates and credit are clear."
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://wfca.com/fire-map/detection/0e7d0c9bafbc4f84",
+      "source_id": "google_alerts_2",
+      "source_name": "Google Alerts #2",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Tracking fires in Hunt, Texas | WFCA Fire Map",
+      "link": "https://wfca.com/fire-map/detection/0e7d0c9bafbc4f84",
+      "published": "2026-11-29T03:14:12+00:00",
+      "summary": "Yell 2001861 acStarted Nov 27 · Updated 1d ago. 3000 ft. MapLibre | © OpenStreetMap contributors · Protomaps. MenuOpen the menu and map settings.",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "Tracking satellite fire detections in Hunt, Texas observed by VIIRS_NOAA20 covering 117.4 acres from 2 merged observations. View on WFCA's real-time fire map.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 6.0,
+    "why": "Live wildfire map of Hunt, Texas; disaster topic, but no image and thin detail.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image was found on the page, the reuse policy is link_only, and the page text is a one-line detection summary with no visual to repost.",
+      "what_it_shows": "A WFCA Fire Map detection page for Hunt, Texas. It reports satellite fire detections observed by VIIRS_NOAA20, covering 117.4 acres from 2 merged observations. No image, date of observation or colour legend is given.",
+      "uncertainties": [
+        "No image on the page, so there is nothing to post as a square",
+        "Reuse policy is link_only and the image licence is not stated",
+        "Observation date and time of the detections are not given (the 2026-11-29 date is the publication timestamp only)",
+        "Which Hunt in Texas is meant is not specified beyond the name",
+        "Detections are satellite hotspots merged by WFCA, and the page does not say whether they are wildfires, prescribed burns or something else",
+        "No image credit on the page"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://wfca.com/fire-map/detection/467f40390f114f16",
+      "source_id": "google_alerts_2",
+      "source_name": "Google Alerts #2",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Tracking fires in Missoula, Montana | WFCA Fire Map - Western Fire Chiefs Association",
+      "link": "https://wfca.com/fire-map/detection/467f40390f114f16",
+      "published": "2026-11-29T03:14:11+00:00",
+      "summary": "WillowWillow7,359 ac · 92% containedStarted Jun 28 · Updated 3d ago. Iron SpringsIron SpringsStarted Nov 15 · Updated 3d ago. 3000 ft. MapLibre .",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "Tracking satellite fire detections in Missoula, Montana observed by SOF from 6 merged observations. View on WFCA's real-time fire map.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 6.0,
+    "why": "Live fire map of Missoula with containment data; disaster map, though no visual preview.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image found on the page, reuse policy is link_only, and the page text is a one-line stub with no sensor, date or visual to describe.",
+      "what_it_shows": "A WFCA (Western Fire Chiefs Association) real-time fire map page for satellite fire detections near Missoula, Montana. The page text says the detection was observed by SOF from 6 merged observations. It gives no date, sensor name, detection size or colour legend.",
+      "uncertainties": [
+        "No image on the page, so there is nothing to repost as a square.",
+        "Reuse policy is link_only and no image licence is stated.",
+        "'SOF' is not explained on the page, so the data source cannot be named safely.",
+        "No detection date or time, fire size or colour legend is given.",
+        "No image credit found."
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://wfca.com/fire-map/texas/henderson_0214?name=Henderson+0214",
+      "source_id": "google_alerts_2",
+      "source_name": "Google Alerts #2",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Tracking the Henderson 0214 Fire in Texas | WFCA Fire Map",
+      "link": "https://wfca.com/fire-map/texas/henderson_0214?name=Henderson+0214",
+      "published": "2026-11-29T21:31:53+00:00",
+      "summary": "Anderson 01661 ac · 0% containedStarted Nov 27 · Updated 1d ago. 5 mi. MapLibre | © OpenStreetMap contributors · Protomaps. MenuOpen the menu and map ...",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "The Henderson 0214 fire in Henderson, Texas is currently 25 acres and 95% contained.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 6.0,
+    "why": "Live Texas fire tracker with acreage and containment; disaster map, but no image.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image was found on the page and the source text is a single status line (25 acres, 95% contained), so there is no striking visual to repost and nothing more to say without guessing.",
+      "what_it_shows": "The page is a WFCA fire map entry for the Henderson 0214 fire in Henderson, Texas. The only information given is that the fire is currently 25 acres and 95% contained. No image, map view, sensor, date or colour key is described.",
+      "uncertainties": [
+        "No image found on the page, so there is nothing to post as a square",
+        "No image credit or licence stated, and the reuse policy is link_only",
+        "No date for the 'currently' figures (25 acres, 95% contained) beyond the alert publication timestamp",
+        "No data source for the perimeter or containment figures is given",
+        "The map itself (perimeter, hotspots, layers) is not described, so what a reader could do with it is unknown"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://www.youtube.com/shorts/iMuLzTN_7wg",
+      "source_id": "google_alerts_3",
+      "source_name": "Google Alerts #3",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "The Eye of a Hurricane, Seen From Space - YouTube",
+      "link": "https://www.youtube.com/shorts/iMuLzTN_7wg",
+      "published": "2026-11-29T17:24:25+00:00",
+      "summary": "The Eye of a Hurricane, Seen From Space ... This content isn't available. Skip video.",
+      "image_url": "https://i.ytimg.com/vi/iMuLzTN_7wg/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDD-vrZDkKqcIAeG0ntXATpivC8jw",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://i.ytimg.com/vi/iMuLzTN_7wg/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDD-vrZDkKqcIAeG0ntXATpivC8jw",
+          "label": ""
+        }
+      ],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "square crop, from 405px of source width (low resolution: upscaled, check sharpness)"
+    },
+    "score": 6.0,
+    "why": "Hurricane eye from space; strong visual, but the item is a video short with no image in feed.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "Source is a YouTube Short with no usable description (page text says the content isn't available), no credit or licence, link_only reuse policy, and a 405px low-resolution image; nothing about the hurricane, sensor or date can be stated without guessing.",
+      "what_it_shows": "A YouTube Short titled 'The Eye of a Hurricane, Seen From Space'. The page text gives no hurricane name, sensor, date or credit, and the video was unavailable on the page, so nothing beyond the title can be stated.",
+      "uncertainties": [
+        "Hurricane name, date and location not stated",
+        "Sensor or platform (satellite or ISS footage) not stated",
+        "No image credit found and licence not stated",
+        "Reuse policy is link_only, so the image should not be reposted",
+        "Image is only 405px wide, would be upscaled and soft in a 1080px square",
+        "Video was unavailable on the page, so its content could not be verified"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  }
+]
