@@ -1,0 +1,342 @@
+[
+  {
+    "item": {
+      "id": "https://wfca.com/fire-map/california/mtz_bdu_bowen",
+      "source_id": "google_alerts_2",
+      "source_name": "Google Alerts #2",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Tracking the Mtz Bdu Bowen Fire in California | WFCA Fire Map",
+      "link": "https://wfca.com/fire-map/california/mtz_bdu_bowen",
+      "published": "2026-12-01T00:26:18+00:00",
+      "summary": "Updated 3d ago. 5 mi. MapLibre . MenuOpen the menu and map settings. FiresBrowse active fires on the map. WFCA Fire Map Supported by FirstNet.",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "The Mtz Bdu Bowen fire in San Bernardino, California is currently 0 acres.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 7.0,
+    "why": "Live interactive wildfire map of a California fire; disaster topic with a map viewer.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image was found on the page, and the text only says the fire is currently 0 acres. There is no striking visual and nothing to explain without guessing.",
+      "what_it_shows": "A WFCA fire-map page for the Mtz Bdu Bowen fire in San Bernardino, California. The only text states the fire is currently 0 acres. No image, map extract, sensor, date or colour legend is available.",
+      "uncertainties": [
+        "No image found on the page, so there is nothing to repost as a square",
+        "No image credit or licence stated, and the reuse policy is link_only",
+        "Page text gives only '0 acres', with no date, perimeter, data source or status of the fire",
+        "The incident name is abbreviated and unexplained, and its status is unclear (a 0-acre entry may be a placeholder or a new record)"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://www.youtube.com/watch?v=GMtUm-4mowo",
+      "source_id": "google_alerts_3",
+      "source_name": "Google Alerts #3",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Where Did This City's Sea Go? - YouTube",
+      "link": "https://www.youtube.com/watch?v=GMtUm-4mowo",
+      "published": "2026-11-30T19:26:16+00:00",
+      "summary": "... Sentinel-2 cloudless, https://s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data). Sources: Britannica, \"Brugge\" and ...",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 7.0,
+    "why": "Sentinel-2 imagery of a vanished coastline; before/after change story with a strong visual hook.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image was found on the page, it is a YouTube video with only a title and a credit snippet, and the reuse policy is link_only, so there is no square to post and the caption could not be written without guessing.",
+      "what_it_shows": "The source is a YouTube video titled 'Where Did This City's Sea Go?'. The only page text is a credit snippet naming Sentinel-2 cloudless (s2maps.eu by EOX IT Services GmbH, contains modified Copernicus Sentinel data) and Britannica, 'Brugge', as sources. The snippet does not describe what the video shows.",
+      "uncertainties": [
+        "No image found on the page, so there is nothing to make a square from",
+        "Reuse policy is link_only and the image licence is not stated",
+        "The video's content is not described: no date, no area covered, no explanation of the title",
+        "The 'Brugge' mention in the sources suggests Bruges, but the snippet does not confirm that this is the city in the title",
+        "Creator or channel name not given, so no credit line can be written",
+        "If the editor wants to feature it, grab a frame from the video with permission from the creator and check the full video for the story"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://wfca.com/fire-map/detection/0136614e075a4176",
+      "source_id": "google_alerts_2",
+      "source_name": "Google Alerts #2",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Tracking fires in Reagan, Texas | WFCA Fire Map - Western Fire Chiefs Association",
+      "link": "https://wfca.com/fire-map/detection/0136614e075a4176",
+      "published": "2026-12-01T00:26:18+00:00",
+      "summary": "Polk 02618 ac · 0% containedStarted Nov 30 · Updated 3h ago. 3000 ft. MapLibre . MenuOpen the menu and map settings. FiresBrowse active fires on the ...",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "Tracking satellite fire detections in Reagan, Texas observed by VIIRS_NOAA21 covering 74.7 acres from 2 merged observations. View on WFCA's real-time fire map.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 6.0,
+    "why": "Live fire tracker map for Reagan, Texas; disaster map, though the image is unconfirmed.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image was found on the page, the reuse policy is link_only, and it is a single automated fire-detection listing with no visual to repost.",
+      "what_it_shows": "A WFCA real-time fire map detection page for Reagan, Texas. It reports a VIIRS_NOAA21 detection covering 74.7 acres, from 2 merged observations. No image, date of observation or colour legend is given.",
+      "uncertainties": [
+        "No image on the page, so there is no square to post",
+        "Image credit and licence not stated; reuse policy is link_only",
+        "Observation date and time not given (the published date is only the alert date)",
+        "Exact location within Reagan, Texas not stated, and it is unclear whether this is a wildfire, a prescribed burn or an industrial heat source",
+        "Detection is satellite-derived and not confirmed as a fire by the source"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://wfca.com/fire-map/oregon/mule_hill?name=Mule+Hill",
+      "source_id": "google_alerts_2",
+      "source_name": "Google Alerts #2",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Tracking the Mule Hill Fire in Oregon | WFCA Fire Map - Western Fire Chiefs Association",
+      "link": "https://wfca.com/fire-map/oregon/mule_hill?name=Mule+Hill",
+      "published": "2026-11-30T18:16:52+00:00",
+      "summary": "WagonStarted Nov 29 · Updated 22h ago. 5 mi. MapLibre . MenuOpen the menu and map settings. FiresBrowse active fires on the map. WFCA Fire Map ...",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "The Mule Hill fire in Douglas, Oregon is currently 25 acres.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 6.0,
+    "why": "Live fire tracker for Mule Hill Fire; disaster topic, but no image and only UI text.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image found on the page, and the only content is a one-line fire-tracker listing (Mule Hill fire, Douglas, Oregon, 25 acres) with no striking visual to repost.",
+      "what_it_shows": "A WFCA fire-tracker page for the Mule Hill fire in Douglas, Oregon, which states only that the fire is currently 25 acres. No image, map view, data source or date for the figure is provided.",
+      "uncertainties": [
+        "No image was found on the page, so there is nothing to repost as a square",
+        "No image credit or licence stated; source type is link_only",
+        "The page text does not say when the 25-acre figure was last updated",
+        "No data source (satellite, aerial or ground report) for the perimeter or acreage is given",
+        "'Douglas, Oregon' is stated without saying whether it refers to Douglas County"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://wfca.com/fire-map/texas/rusk_0203?name=Rusk+0203",
+      "source_id": "google_alerts_2",
+      "source_name": "Google Alerts #2",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Tracking the Rusk 0203 Fire in Texas | WFCA Fire Map - Western Fire Chiefs Association",
+      "link": "https://wfca.com/fire-map/texas/rusk_0203?name=Rusk+0203",
+      "published": "2026-11-30T07:47:19+00:00",
+      "summary": "Rusk 022510 ac · 85% containedStarted Nov 29 · Updated 57m ago. 5 mi. MapLibre | © OpenStreetMap contributors · Protomaps. MenuOpen the menu and map ...",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "The Rusk 0203 fire in Rusk, Texas is currently 3 acres and 50% contained.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 6.0,
+    "why": "Active fire map on a disaster topic; no image, mostly interface text.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image was found on the page, the reuse policy is link_only, and the text is a single status line about a very small (3 acre) fire, so there is no striking visual to share.",
+      "what_it_shows": "The page is a Western Fire Chiefs Association fire map entry for the Rusk 0203 fire in Rusk, Texas. The only information given is that the fire is currently 3 acres and 50% contained. No map image, data source, date or colour legend is available.",
+      "uncertainties": [
+        "No image found on the page, so there is nothing to make the square from",
+        "Image credit and licence not stated; reuse policy is link_only",
+        "No date or time for the 3 acre and 50% containment figures, which will change as the fire does",
+        "Data source and sensor behind the map are not stated",
+        "Unclear whether the page is an interactive map and what it displays"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://wfca.com/fire-map/detection/0d49067dfe544cf5",
+      "source_id": "google_alerts_2",
+      "source_name": "Google Alerts #2",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Tracking fires in Upton, Texas | WFCA Fire Map - Western Fire Chiefs Association",
+      "link": "https://wfca.com/fire-map/detection/0d49067dfe544cf5",
+      "published": "2026-12-01T00:22:19+00:00",
+      "summary": "Mitts52 acStarted Nov 30 · Updated 2h ago. 3000 ft. MapLibre . MenuOpen the menu and map settings. FiresBrowse active fires on the map. WFCA Fire ...",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "Tracking satellite fire detections in Upton, Texas observed by VIIRS_NOAA20 covering 92.5 acres from 2 merged observations. View on WFCA's real-time fire map.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 6.0,
+    "why": "Live wildfire map for Upton, Texas; disaster topic, no visual preview.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image was found on the page (link-only alert for a WFCA fire detection page), so there is no striking visual to repost, and the text gives only one small detection with no date or context.",
+      "what_it_shows": "The page is a WFCA real-time fire map entry for Upton, Texas. It reports a satellite fire detection observed by VIIRS_NOAA20, covering 92.5 acres from 2 merged observations. No image, observation date, colour legend or credit is given.",
+      "uncertainties": [
+        "No image available, so there is nothing to build the 1080x1080 square from",
+        "No image credit or licence stated on the page; the source is link-only",
+        "Observation date and time of the detection are not given (only the alert publication date)",
+        "Colour legend and how the 92.5 acres figure was derived from the merged observations are not stated",
+        "No information on whether the detection is a wildfire, a prescribed burn or an industrial flare (common in oil and gas areas); the source does not say"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://unn.ua/en/news/saudi-arabia-ramps-up-oil-exports-after-nearly-three-month-low-what-satellites-recorded",
+      "source_id": "google_alerts_3",
+      "source_name": "Google Alerts #3",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Saudi Arabia ramps up oil exports after nearly three-month low – what satellites recorded",
+      "link": "https://unn.ua/en/news/saudi-arabia-ramps-up-oil-exports-after-nearly-three-month-low-what-satellites-recorded",
+      "published": "2026-11-30T15:20:17+00:00",
+      "summary": "Before that, European Union satellites Sentinel 1 and Sentinel 2 recorded only 2 large oil tankers over 5 days, each capable of carrying about 2 ...",
+      "image_url": "https://unn.ua/img/2026/11/29/1795976506-3288-large.webp",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "Satellites recorded three tankers near the Ras Tanura terminal after the weakest exports in nearly three months. Attacks on\nvessels have become more frequent in the region.\nSaudi Arabia is showing signs of resuming oil exports through the Persian Gulf after its weakest week in nearly three months, despite an increase in the number of attacks on tankers in the region. Bloomberg reported this, citing satellite imagery, writes UNN .\nImages of Saudi Arabia’s main export terminals in Ras Tanura showed 3 oil tankers that were likely loading crude oil.\nBefore that, European Union satellites Sentinel 1 and Sentinel 2 recorded only 2 large oil tankers over 5 days, each capable of carrying about 2 million barrels of crude.\nThe US pressured Venezuela and Iraq to leave OPEC – Reuters revealed the Trump administration’s plans 28.11.26, 04:37 • 5990 views\nThis is the lowest figure since the beginning of September. By comparison, during the comparable period through November 22, at least 8 different vessels were spotted at the kingdom’s export facilities.\nThe slowdown in exports came amid an increase in attacks on tankers passing through the Strait of Hormuz, which connects the Persian Gulf with the open sea, as well as attacks on other facilities in Saudi Arabia.\nAt the same time, Bloomberg notes that, due to the lack of satellite imagery for Wednesday and Thursday, some vessels may have gone unnoticed.\nThe oil company Saudi Aramco and the Saudi Ministry of Energy did not respond to journalists’ inquiries about the export situation.\nOil prices have plunged by nearly 20% in a month – OPEC+ prepares for a new test 29.11.26, 19:06 • 4136 views",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://unn.ua/img/2026/11/29/1795976506-3288-large.webp",
+          "label": ""
+        }
+      ],
+      "alt_images": [
+        {
+          "url": "https://unn.ua/_next/image?url=https%3A%2F%2Fimg.unn.ua%2Fimg%2F2026%2F11%2F29%2F1795976506-3288-large.webp&w=720&q=75",
+          "label": ""
+        }
+      ],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "square crop, from 653px of source width (low resolution: upscaled, check sharpness)"
+    },
+    "score": 6.0,
+    "why": "Sentinel-1/2 satellite tanker tracking story; a clear Earth-observation angle, though no image was carried.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "This is a news write-up of a Bloomberg report, and the page text does not describe the image. There is no image credit, no licence, no sensor or date for the visual, and the crop is low resolution (653px upscaled), so a caption would mean guessing.",
+      "what_it_shows": "The page reports that Bloomberg, citing satellite imagery, saw 3 likely loading oil tankers at Saudi Arabia's Ras Tanura terminal after its weakest week in nearly three months. Sentinel-1 and Sentinel-2 had earlier recorded only 2 large tankers over 5 days, against at least 8 vessels in the comparable period to 22 November. The page does not say what the attached image is, which sensor made it or when, or who made it.",
+      "uncertainties": [
+        "The page does not say what the image shows or whether it is a satellite image at all.",
+        "No image credit is given on the page (NOT FOUND), and the licence is not stated.",
+        "The source is link-only reuse, so the image may not be reusable.",
+        "The image is low resolution (653px wide) and would be upscaled for the square.",
+        "The tanker counts come from Bloomberg via UNN, and Bloomberg notes that missing imagery for Wednesday and Thursday means some vessels may have gone unseen.",
+        "Check whether Bloomberg or the satellite provider published the original imagery. That would be a better source for a post."
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  }
+]
