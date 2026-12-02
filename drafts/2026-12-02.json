@@ -1,19 +1,92 @@
 [
   {
     "item": {
-      "id": "https://wfca.com/fire-map/oklahoma/mitts?name=MITTS",
+      "id": "https://science.nasa.gov/?p=1529740",
+      "source_id": "nasa_eo",
+      "source_name": "NASA Earth Observatory",
+      "source_type": "eo_imagery",
+      "licence": "reuse",
+      "title": "Shades of Autumn and Winter in Japan",
+      "link": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+      "published": "2026-12-02T05:01:00+00:00",
+      "summary": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123.jpg?w=1440&h=1199&fit=clip",
+      "credit_hint": "NASA Earth Observatory",
+      "source_tag": "@NASAEarth",
+      "page_text": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.\nThe reds and yellows of autumn met a touch of winter white in the Japanese Alps in late November 2026. A wintry blast brought a round of early-season snowfall to mountainous regions, while lower-elevation forests still displayed colorful fall foliage. Nearby, Mount Fuji sported a bright white cap after what had been an unusually late start for snow on the country’s tallest peak.\nThe OLI (Operational Land Imager) on Landsat 9 captured this image on November 23, 2026, during a period of calm between storms. On November 19, a cold air mass laden with moisture from the Sea of Japan began pushing over the Japanese archipelago from the northwest, according to news reports . Over the following days, mountainous terrain forced air upward, causing water vapor to condense and fall as snow.\nSnow from the storm blanketed Japan’s Southern Alps , or Minami Alps, shown here, about 150 kilometers (90 miles) west of Tokyo. This range contains some of the country’s tallest peaks, with several exceeding 3,000 meters (9,800 feet). Snowfall was even more widespread in northern and central regions of the country, where accumulations of up to 44 centimeters (17 inches) were reported.\nSigns of autumn remained in the hills, however, and the Minami Alps featured brilliant fall foliage sought out during the season of momijigari , or “red leaf hunting.” In Japan, fall color appears first in northern regions and higher elevations and then advances southward and downslope. Colors typically reach their peak in mid- to late November in the area shown here. In 2026, the Japan Meteorological Corporation forecast that some regions would peak later than normal .\nMeanwhile, snow covered the cone-shaped peak of Mount Fuji, but its arrival on the iconic volcano was also behind schedule in 2026. The first snowcap of the season appeared on October 30, about four weeks later than usual, according to news reports . (The latest appearance of a snowcap on record occurred in 2024 .)\nWintry weather returned to the mountains after this image was captured. More snow fell across northern Japan on November 25 , prompting several ski resorts to prepare for opening.\nNASA Earth Observatory image by Lauren Dauphin, using Landsat data from the U.S. Geological Survey . Story by Lindsey Doermann.\nStay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet.\nA widespread, early-season snowstorm blanketed California’s mountains in white in mid-November 2026.\nA modern satellite makes it possible to pursue the ancient tradition of leaf-peeping in a whole new way.\nBack-to-back winter storms in August 2026 brought snowfall to northern Chile, from the Andes to near the Pacific coast.\nSubscribe to the Earth Observatory and get the Earth in your inbox.\nNASA's Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery.\nOpen access to NASA’s archive of Earth science data",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123.jpg",
+          "label": ""
+        }
+      ],
+      "alt_images": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_lrg.jpg",
+          "label": ""
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123.jpg?w=1440&h=1199&fit=clip",
+          "label": ""
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shades-of-autumn-and-winter-in-japan/autumnjapan_oli2_20261123_lrg.jpg?w=150&h=150&fit=clip",
+          "label": ""
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/iotd-banner.jpg?w=1536&h=1406&fit=clip",
+          "label": ""
+        },
+        {
+          "url": "https://images-assets.nasa.gov/image/NHQ202212160009/NHQ202212160009~large.jpg?w=1920&h=1920&fit=clip&crop=faces%2Cfocalpoint",
+          "label": ""
+        }
+      ],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "drafts/images/2026-12-02-1-shades-of-autumn-and-winter-in-japan.jpg",
+      "image_note": "square crop, from 1066px of source width"
+    },
+    "score": 8.0,
+    "why": "NASA Earth Observatory Landsat-style image of Japan's autumn colour and early snow, with credit.",
+    "draft": {
+      "worth_posting": true,
+      "skip_reason": "",
+      "what_it_shows": "A Landsat 9 OLI image from 23 November 2026 of Japan's Southern (Minami) Alps, about 150 km west of Tokyo. Early-season snow covers the high ground while lower-elevation forests still show autumn reds and yellows. The page does not give a band combination or colour key.",
+      "uncertainties": [
+        "Band combination is not stated; the colours look natural but the source does not say so, so the captions do not claim it.",
+        "Image licence is not stated on the page; the credit line was supplied as NASA Earth Observatory. The page text also credits Lauren Dauphin, with Landsat data from the U.S. Geological Survey.",
+        "The page does not say whether Mount Fuji is inside the frame ('Nearby, Mount Fuji...'), so the captions only say it is nearby.",
+        "The Fuji snowcap date (30 October, about four weeks late) and the storm timing come from news reports cited by the source, so they are hedged in the captions.",
+        "Source image is only 1066 px wide, so the 1080 px square is slightly upscaled."
+      ],
+      "image_credit": "Image: NASA Earth Observatory",
+      "facebook": "Autumn reds and early winter snow share the same slopes in this Landsat 9 view of Japan.\n\nCaptured on 23 November 2026, the image shows the Southern Alps (Minami Alps), about 150 km west of Tokyo, where several peaks top 3,000 m. A cold air mass from the Sea of Japan began pushing in on 19 November, yet the lower forests still held their fall colour.\n\nFind out more: https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/\n\nImage: NASA Earth Observatory\n\n#Geoawesome #Landsat #Japan #Snow #Autumn",
+      "instagram": "Red leaves below, fresh snow above: Japan's Southern Alps on 23 November 2026.\n\nLandsat 9 caught the range in a calm between storms, with snow on the peaks and autumn colour still in the lower forests. Nearby, Mount Fuji wore a bright white cap, though its first snowcap of the season came about four weeks late, according to news reports.\n\nLearn more: https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/\n\nImage: NASA Earth Observatory\n\n#Geoawesome #Landsat #Japan #Fuji #Autumn",
+      "x": "Mount Fuji's first snowcap of 2026 came about four weeks late, per news reports. Landsat 9 caught snow and fall colour together in the Southern Alps on 23 Nov.\nhttps://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/\nImage: NASA Earth Observatory\n#Geoawesome #Landsat #Japan",
+      "alt_text": "Satellite image of Japan's Southern Alps with white snow on the high ridges and peaks, and red, orange and yellow autumn forest on the lower slopes and valleys."
+    },
+    "problems": {},
+    "image_url": "https://raw.githubusercontent.com/walczakagh/geoawesome-social-agent/main/drafts/images/2026-12-02-1-shades-of-autumn-and-winter-in-japan.jpg"
+  },
+  {
+    "item": {
+      "id": "https://wfca.com/fire-map/texas/whooping_crane?name=Whooping+Crane",
       "source_id": "google_alerts_2",
       "source_name": "Google Alerts #2",
       "source_type": "alerts",
       "licence": "link_only",
-      "title": "Tracking the Mitts Fire in Oklahoma | WFCA Fire Map - Western Fire Chiefs Association",
-      "link": "https://wfca.com/fire-map/oklahoma/mitts?name=MITTS",
-      "published": "2026-12-01T15:31:43+00:00",
-      "summary": "Duckpond18 acStarted Nov 25 · Updated 9h ago. 5 mi. MapLibre . MenuOpen the menu and map settings. FiresBrowse active fires on the map. WFCA Fire ...",
+      "title": "Tracking the Whooping Crane Fire in Texas | WFCA Fire Map",
+      "link": "https://wfca.com/fire-map/texas/whooping_crane?name=Whooping+Crane",
+      "published": "2026-12-01T23:32:20+00:00",
+      "summary": "Updated 4d ago. 5 mi. MapLibre . MenuOpen the menu and map settings. FiresBrowse active fires on the map. WFCA Fire Map Supported by FirstNet.",
       "image_url": "",
       "credit_hint": "",
       "source_tag": "",
-      "page_text": "The Mitts fire in Osage, Oklahoma is currently 52 acres.",
+      "page_text": "The Whooping Crane fire in Shelby, Texas is currently 30 acres.",
       "image_credit": "",
       "image_licence": "",
       "extra_images": [],
@@ -25,401 +98,18 @@
       "image_note": "no image found on the page"
     },
     "score": 7.0,
-    "why": "Live interactive wildfire map of the Mitts Fire; disaster topic with a playable map.",
+    "why": "Live wildfire map tracker for a Texas fire; interactive and disaster-driven, though no image.",
     "draft": {
       "worth_posting": false,
-      "skip_reason": "No image or map was found on the page, and the text is a single line (the Mitts fire in Osage, Oklahoma is currently 52 acres), so there is no striking visual to repost and nothing more could be said without guessing.",
-      "what_it_shows": "The source is a WFCA fire map page for the Mitts fire in Osage, Oklahoma. The only text states the fire is currently 52 acres. No image, map view, data source, date or colour legend is available.",
+      "skip_reason": "No image was found on the page, the only text is a one-line acreage figure (30 acres), and the source is link-only, so there is no striking visual to share and nothing to describe without guessing.",
+      "what_it_shows": "The page is a WFCA fire map entry for the Whooping Crane fire in Shelby, Texas, stating the fire is currently 30 acres. No image, sensor, date or colour legend is available from the source.",
       "uncertainties": [
-        "No image found on the page, so there is nothing to post as a square",
-        "No image credit or licence stated; source is link_only reuse policy",
-        "Page text gives only the 52-acre figure with no timestamp, so it may be out of date",
-        "No data source for the fire perimeter or acreage (agency, satellite or sensor) is stated",
-        "Map content and legend could not be assessed from the page text"
-      ],
-      "image_credit": "",
-      "facebook": "",
-      "instagram": "",
-      "x": "",
-      "alt_text": ""
-    },
-    "problems": {},
-    "image_url": ""
-  },
-  {
-    "item": {
-      "id": "https://japantoday.com/category/national/japan-growing-a-little-thanks-to-volcano-near-iwo-jima",
-      "source_id": "google_alerts_3",
-      "source_name": "Google Alerts #3",
-      "source_type": "alerts",
-      "licence": "link_only",
-      "title": "Japan might be growing a little thanks to volcano near Iwo Jima",
-      "link": "https://japantoday.com/category/national/japan-growing-a-little-thanks-to-volcano-near-iwo-jima",
-      "published": "2026-12-01T21:59:00+00:00",
-      "summary": "Image: NASA Earth Observatory by Michala Garrison, using Landsat data from the U.S. Geological Survey national ... Photos: NASA Earth Observatory images ...",
-      "image_url": "",
-      "credit_hint": "",
-      "source_tag": "",
-      "page_text": "",
-      "image_credit": "",
-      "image_licence": "",
-      "extra_images": [],
-      "images": [],
-      "alt_images": [],
-      "origin_url": "",
-      "fetch_page": true,
-      "square_path": "",
-      "image_note": "no image found on the page"
-    },
-    "score": 7.0,
-    "why": "Volcano island growth via NASA Earth Observatory satellite imagery; credited space imagery.",
-    "draft": {
-      "worth_posting": false,
-      "skip_reason": "No image was found on the page and the text gives only a headline and a truncated credit fragment (NASA Earth Observatory, Landsat, USGS), with no date, location detail or description of what a visual shows. A caption would require guessing.",
-      "what_it_shows": "Nothing can be confirmed. The headline says a volcano near Iwo Jima may be adding a little land to Japan. A credit fragment mentions a NASA Earth Observatory image by Michala Garrison using Landsat data from the U.S. Geological Survey, but no image is attached and the page text does not say which image it refers to.",
-      "uncertainties": [
-        "No image on the page (IMAGE NOTE), and the image credit field is empty",
-        "The credit fragment in the page text is truncated and cannot be tied to a specific image",
-        "No Landsat acquisition dates, volcano name, size of new land or any numbers are given",
-        "Source type is link_only and the image licence is not stated",
-        "Could check the original NASA Earth Observatory image page and repost from there if it has a suitable image"
-      ],
-      "image_credit": "",
-      "facebook": "",
-      "instagram": "",
-      "x": "",
-      "alt_text": ""
-    },
-    "problems": {},
-    "image_url": ""
-  },
-  {
-    "item": {
-      "id": "https://www.youtube.com/shorts/vVvsLCBFSjU",
-      "source_id": "google_alerts_3",
-      "source_name": "Google Alerts #3",
-      "source_type": "alerts",
-      "licence": "link_only",
-      "title": "A Satellite That Sees at Night - YouTube",
-      "link": "https://www.youtube.com/shorts/vVvsLCBFSjU",
-      "published": "2026-12-01T15:48:22+00:00",
-      "summary": "One Greenland glacier, two views. Landsat 9 shows Petermann Glacier in summer light and winter infrared. Images: USGS EROS / Landsat 9.",
-      "image_url": "https://i.ytimg.com/vi/vVvsLCBFSjU/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCi9pxlz7Gofuyi8lPHFp3idal-gQ",
-      "credit_hint": "",
-      "source_tag": "",
-      "page_text": "",
-      "image_credit": "",
-      "image_licence": "",
-      "extra_images": [],
-      "images": [
-        {
-          "url": "https://i.ytimg.com/vi/vVvsLCBFSjU/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCi9pxlz7Gofuyi8lPHFp3idal-gQ",
-          "label": ""
-        }
-      ],
-      "alt_images": [],
-      "origin_url": "",
-      "fetch_page": true,
-      "square_path": "drafts/images/2026-12-02-3-a-satellite-that-sees-at-night-youtube.jpg",
-      "image_note": "square crop, from 405px of source width (low resolution: upscaled, check sharpness)"
-    },
-    "score": 7.0,
-    "why": "Petermann Glacier two views from Landsat 9, summer light and winter infrared; climate and imagery credit.",
-    "draft": {
-      "worth_posting": true,
-      "skip_reason": "",
-      "what_it_shows": "Two Landsat 9 views of Petermann Glacier in Greenland: one in summer light and one in winter infrared. The source is a YouTube Short, so the square is a video frame. The page gives no dates, band combination or colour key.",
-      "uncertainties": [
-        "Reuse policy is link_only and no image licence is stated on the page: check that a repost of the frame is allowed before publishing.",
-        "The credit was not found as an image credit, so it is taken from the page text ('Images: USGS EROS / Landsat 9'). Confirm it.",
-        "The image is a video still cropped from only 405px of source width, so it will be soft when upscaled: check sharpness.",
-        "The video title says 'sees at night', but the page text only mentions summer light and winter infrared. The captions do not claim night imaging.",
-        "No acquisition dates, bands, spectral range (e.g. thermal or shortwave) or colour meaning are given.",
-        "I have not seen the image, so the layout of the two views in the square and the alt text are based on the page text only."
-      ],
-      "image_credit": "Image: USGS EROS / Landsat 9",
-      "facebook": "One Greenland glacier, two seasons, two parts of the spectrum, all from Landsat 9.\n\nPetermann Glacier is shown in summer light and in winter infrared. Side by side, the pair shows how much a change of season and wavelength alters the look of the same ice. The source gives no dates, bands or colour key, so read it as a visual comparison rather than a measurement.\n\nRead more: https://www.youtube.com/shorts/vVvsLCBFSjU\nImage: USGS EROS / Landsat 9\n#Geoawesome #Landsat #Greenland #Glaciers #Infrared",
-      "instagram": "Petermann Glacier, Greenland, in summer light and in winter infrared.\n\nBoth views come from Landsat 9, and the contrast is the point: the same ice reads very differently across season and wavelength. No dates or band details are given, so this is a look rather than a dataset. Worth a glance for anyone who works with multi-season or multi-band imagery.\n\nFind out more: https://www.youtube.com/shorts/vVvsLCBFSjU\nImage: USGS EROS / Landsat 9\n#Geoawesome #Landsat9 #Greenland #Glaciers",
-      "x": "Petermann Glacier, Greenland: summer light vs winter infrared, both from Landsat 9.\nhttps://www.youtube.com/shorts/vVvsLCBFSjU\nImage: USGS EROS / Landsat 9\n#Geoawesome #Landsat #Greenland #Glaciers",
-      "alt_text": "Two Landsat 9 views of Petermann Glacier in Greenland, one in summer light and one in winter infrared."
-    },
-    "problems": {},
-    "image_url": "https://raw.githubusercontent.com/walczakagh/geoawesome-social-agent/main/drafts/images/2026-12-02-3-a-satellite-that-sees-at-night-youtube.jpg"
-  },
-  {
-    "item": {
-      "id": "https://www.instagram.com/reel/Dgar6iLN_pP/",
-      "source_id": "google_alerts_5",
-      "source_name": "Google Alerts #5",
-      "source_type": "alerts",
-      "licence": "link_only",
-      "title": "This map shows flooded roads right now. Every photo came from a truck's dashcam ... - Instagram",
-      "link": "https://www.instagram.com/reel/Dgar6iLN_pP/",
-      "published": "2026-12-01T19:25:52+00:00",
-      "summary": "This map shows flooded roads right now. Every photo came from a truck's dashcam. Comment “flood” and I'll send you the link.",
-      "image_url": "",
-      "credit_hint": "",
-      "source_tag": "",
-      "page_text": "",
-      "image_credit": "",
-      "image_licence": "",
-      "extra_images": [],
-      "images": [],
-      "alt_images": [],
-      "origin_url": "",
-      "fetch_page": true,
-      "square_path": "",
-      "image_note": "no image found on the page"
-    },
-    "score": 7.0,
-    "why": "Map of flooded roads from dashcam photos; disaster theme, but thin caption and no image.",
-    "draft": {
-      "worth_posting": false,
-      "skip_reason": "No image was found on the page, and the source gives no place, date, creator, data details or map link: it is an Instagram reel teaser that asks viewers to comment for the link.",
-      "what_it_shows": "The page text says a map shows currently flooded roads, with every photo coming from a truck's dashcam. It gives no location, date, platform, creator or image, so nothing more can be said without guessing.",
-      "uncertainties": [
-        "No image found on the page and no image credit or licence stated (reuse policy: link_only)",
-        "The creator of the reel and of the map is not named",
-        "The map's name, location, date and data source are not stated",
-        "The dashcam claim is the poster's own and cannot be verified from this page",
-        "The map link is only given to people who comment, so there is no public link to the map itself",
-        "Worth tracing the map to its original publisher (a dashcam-based road-flooding map) before reconsidering"
-      ],
-      "image_credit": "",
-      "facebook": "",
-      "instagram": "",
-      "x": "",
-      "alt_text": ""
-    },
-    "problems": {},
-    "image_url": ""
-  },
-  {
-    "item": {
-      "id": "https://www.timeout.com/los-angeles/news/this-map-shows-how-much-rain-your-neighborhood-has-gotten-during-l-a-s-life-threatening-storm-120126",
-      "source_id": "google_alerts_5",
-      "source_name": "Google Alerts #5",
-      "source_type": "alerts",
-      "licence": "link_only",
-      "title": "This map shows how much rain your neighborhood has gotten during L.A.'s “life-threatening” storm",
-      "link": "https://www.timeout.com/los-angeles/news/this-map-shows-how-much-rain-your-neighborhood-has-gotten-during-l-a-s-life-threatening-storm-120126",
-      "published": "2026-12-01T18:49:34+00:00",
-      "summary": "This map shows how much rain your neighborhood has gotten during L.A.'s “life-threatening” storm. The wider region is already seeing rainfall rates ...",
-      "image_url": "https://media.timeout.com/images/106093625/image.jpg",
-      "credit_hint": "",
-      "source_tag": "",
-      "page_text": "Thanks for subscribing! Look out for your first newsletter in your inbox soon!\nThe best of Los Angeles straight to your inbox\nWe help you navigate a myriad of possibilities. Sign up for our newsletter for the best of the city.\nBy entering your email address you agree to our Terms of Use and Privacy Policy and consent to receive emails from Time Out about news, events, offers and partner promotions.\nThanks for subscribing! Look out for your first newsletter in your inbox soon!\nSign up for our email to enjoy Los Angeles without spending a thing (as well as some options when you’re feeling flush).\nDéjà vu! We already have this email. Try another?\nBy entering your email address you agree to our Terms of Use and Privacy Policy and consent to receive emails from Time Out about news, events, offers and partner promotions.\nThe wider region is already seeing rainfall rates between 1 to 2.25 inches per hour.\nJust as the anxiety from the holiday weekend’s quake swarm started to wane, it was time to begin bracing for what the National Weather Service has called “potentially life-threatening flooding” across Los Angeles, Ventura and southern Santa Barbara Counties.\nThe projected rain totals (about two to six inches in most areas, but double that in coastal foothills) could set records, but it’s the rate of rain (up to 1.25 inches per hour in many areas, and more in foothills) that has forecasters sounding the alarm over this “dangerous and rare” storm—and even warning folks to “not listen to the social media trolls downplaying this storm.”\nSo with the weather event already battering down on the region, it’s maybe time to shift from “how bad will it be” to “how bad is it already.” You can pull up your phone’s weather app to see shifting predictions for rainfall totals, but if you want some concrete data on what’s already fallen, the NWS points to this very easy-to-use precipitation map provided by Ventura County Public Works (excerpted below, but you can zoom into specific areas via the above link).\nA post shared by NWS Los Angeles (@nwslosangeles)\nThe map tracks precise rainfall totals over the past 24 hours across L.A., Orange, San Bernardino, Ventura, Santa Barbara and San Luis Obispo Counties. It doesn’t display figures quite as granular as every block of the city, but it’s likely you’ll find a monitoring site within a few miles of where you live. And perhaps more helpfully if you need to venture outside of your own neighborhood, it paints an overall picture of which areas have been particularly soaked. As of around 10am Tuesday morning, most of L.A. County has received under an inch or so of rain—the NWS expects heavier rain by the afternoon—but some canyon communities in the Santa Monica Mountains have already seen upwards of seven inches of rain. In the heaviest rainfall areas, the NWS has already reported rainfall rates as high as 2.25 inches in an hour.\nThe timing and severity varies by area, but flash flood warnings and flood watches remain in effect through Tuesday. In response, many local landmarks—including Universal Studios Hollywood , the L.A. Zoo , the Getty Center and Villa , LACMA , the Huntington , the Broad , the Hammer Museum and MOCA —have decided to close on Tuesday.\nTo put today’s up-to-six-inches prediction into perspective, Downtown L.A. averages 14.8 inches of rain for the entire year. And DTLA has only recorded above five inches of rain three times in the past nearly 150 years: most recently on December 28, 2004, which saw 5.55 inches, and most notably a record-setting 5.88 inches in 1938, during a flood that would ultimately lead to L.A.’s rivers being lined in concrete.\nBeen there, done that? Think again, my friend.\nBy entering your email address you agree to our Terms of Use and Privacy Policy and consent to receive emails from Time Out about news, events, offers and partner promotions.\nThanks for subscribing! Look out for your first newsletter in your inbox soon!\nBy entering your email address you agree to our Terms of Use and Privacy Policy and consent to receive emails from Time Out about news, events, offers and partner promotions.\nThanks for subscribing! Look out for your first newsletter in your inbox soon!",
-      "image_credit": "",
-      "image_licence": "",
-      "extra_images": [],
-      "images": [
-        {
-          "url": "https://media.timeout.com/images/106093625/image.jpg",
-          "label": ""
-        }
-      ],
-      "alt_images": [
-        {
-          "url": "https://media.timeout.com/images/106215289/170/170/image.jpg",
-          "label": ""
-        },
-        {
-          "url": "https://media.timeout.com/images/106093625/750/422/image.jpg",
-          "label": ""
-        },
-        {
-          "url": "http://media.timeout.com/images/106472465/image.webp",
-          "label": ""
-        },
-        {
-          "url": "https://www.timeout.com/static/images/loading_icon.gif",
-          "label": ""
-        }
-      ],
-      "origin_url": "",
-      "fetch_page": true,
-      "square_path": "drafts/images/2026-12-02-5-this-map-shows-how-much-rain-your-neighb.jpg",
-      "image_note": "square crop, from 1363px of source width"
-    },
-    "score": 7.0,
-    "why": "Rainfall-by-neighbourhood map during a disaster storm; strong climate hook, interactive-style map.",
-    "draft": {
-      "worth_posting": true,
-      "skip_reason": "",
-      "what_it_shows": "An excerpt of Ventura County Public Works' precipitation map, which the NWS pointed to during a major L.A.-area storm. It shows rainfall totals over the past 24 hours from monitoring sites across L.A., Orange, San Bernardino, Ventura, Santa Barbara and San Luis Obispo Counties. The article says that by around 10am Tuesday most of L.A. County had under an inch, while some Santa Monica Mountains canyon communities had upwards of seven inches. The page does not explain the colour scale.",
-      "uncertainties": [
-        "Colour scale and legend are not described in the source, so the captions do not explain the colours.",
-        "No image credit on the page. The credit is built from the article text, which says the map is provided by Ventura County Public Works, plus the publisher (Time Out). Check it against the image itself.",
-        "Image licence not stated and the reuse policy is link_only. Confirm the crop is acceptable before posting.",
-        "I could not see the image. The article's 10am Tuesday figures may not match the time of the excerpted map, and the crop should be checked for legibility.",
-        "The data source behind the map (gauge network, update interval) is not stated.",
-        "The 2.25 inches per hour rate and the seven-inch figure come from the article's reporting of NWS data. The seven inches is given as 'upwards of'."
-      ],
-      "image_credit": "Map: Ventura County Public Works via Time Out",
-      "facebook": "Some Santa Monica Mountains canyon communities had logged upwards of seven inches of rain by around 10am Tuesday.\n\nThis is Ventura County Public Works' map of 24-hour totals across six counties, the one the NWS pointed to. Most of L.A. County was still under an inch, while rates as high as 2.25 inches an hour were reported in the heaviest areas.\n\nRead more: https://www.timeout.com/los-angeles/news/this-map-shows-how-much-rain-your-neighborhood-has-gotten-during-l-a-s-life-threatening-storm-120126\n\nMap: Ventura County Public Works via Time Out\n\n#Geoawesome #Rainfall #Floods #California #Hydrology",
-      "instagram": "Two to six inches of rain forecast in most areas, against 14.8 inches in a whole year for Downtown L.A.\n\nThe map shows 24-hour totals from monitoring sites across six counties, published by Ventura County Public Works. By around 10am Tuesday most of L.A. County had under an inch, but some canyon communities in the Santa Monica Mountains were already past seven.\n\nFind out more: https://www.timeout.com/los-angeles/news/this-map-shows-how-much-rain-your-neighborhood-has-gotten-during-l-a-s-life-threatening-storm-120126\n\nMap: Ventura County Public Works via Time Out\n\n#Geoawesome #Rainfall #Weather #California #Maps",
-      "x": "NWS reported rainfall rates up to 2.25 inches an hour in L.A.'s heaviest areas. This map shows 24-hour totals across six counties.\nhttps://www.timeout.com/los-angeles/news/this-map-shows-how-much-rain-your-neighborhood-has-gotten-during-l-a-s-life-threatening-storm-120126\nMap: Ventura County Public Works via Time Out\n#Geoawesome #Rainfall #Floods #California",
-      "alt_text": "Map of 24-hour rainfall totals at monitoring sites across Southern California counties, excerpted from a Ventura County Public Works precipitation map."
-    },
-    "problems": {},
-    "image_url": "https://raw.githubusercontent.com/walczakagh/geoawesome-social-agent/main/drafts/images/2026-12-02-5-this-map-shows-how-much-rain-your-neighb.jpg"
-  },
-  {
-    "item": {
-      "id": "https://flowingdata.com/?p=83553",
-      "source_id": "flowingdata",
-      "source_name": "FlowingData",
-      "source_type": "maps",
-      "licence": "link_only",
-      "title": "Data centers seen from above",
-      "link": "https://flowingdata.com/2026/12/01/data-centers-seen-from-above/",
-      "published": "2026-12-01T14:30:59+00:00",
-      "summary": "From C.J. Robinson for NYT’s the Upshot, data centers get the “seen from… Tags: C.J. Robinson , data center , satellite imagery , Upshot",
-      "image_url": "https://flowingdata.com/wp-content/uploads/2026/11/data-centers-from-above-750x459.png",
-      "credit_hint": "via FlowingData",
-      "source_tag": "",
-      "page_text": "From C.J. Robinson for NYT’s the Upshot, data centers get the “seen from above” treatment :\nAccording to Cleanview , an energy data company, 180 new data center buildings were completed last year, a 170 percent jump from 2021. Those new projects were spread across 22 states, including almost 50 new buildings in Virginia alone. (Cleanview considers a data center to be any building dedicated to computing or holding servers.)\nIt’s a surge of construction that can be best seen from the sky, using aerial imagery.\nThe curtain-rise interaction works well to show the empty fields first and then the current data center buildouts as you scroll.\nGet access to courses, tutorials, and more resources.",
-      "image_credit": "2007-Present FlowingData. All rights reserved.",
-      "image_licence": "",
-      "extra_images": [],
-      "images": [
-        {
-          "url": "https://flowingdata.com/wp-content/uploads/2026/11/data-centers-from-above.png",
-          "label": ""
-        }
-      ],
-      "alt_images": [
-        {
-          "url": "https://flowingdata.com/wp-content/uploads/2026/11/data-centers-from-above.png",
-          "label": ""
-        }
-      ],
-      "origin_url": "",
-      "fetch_page": true,
-      "square_path": "",
-      "image_note": "square crop, from 856px of source width"
-    },
-    "score": 7.0,
-    "why": "Satellite imagery of data centers from above; a striking geo visual with a clear story.",
-    "draft": {
-      "worth_posting": false,
-      "skip_reason": "Source is marked link_only with all rights reserved and no image licence stated, and the page gives no site, imagery source or date for the visual, so a repost would need guessing.",
-      "what_it_shows": "FlowingData links to a NYT Upshot piece by C.J. Robinson that uses aerial imagery to show data centre construction. A scroll-driven 'curtain-rise' interaction reveals empty fields first, then the current buildings. The page gives no sensor, imagery provider, locations or image dates.",
-      "uncertainties": [
-        "Reuse policy is link_only and the credit on the page reads '2007-Present FlowingData. All rights reserved.' Reposting the square image looks like a rights problem.",
-        "The imagery is from the NYT Upshot piece (C.J. Robinson), not FlowingData, so the correct credit is unclear.",
-        "The page does not say which site(s) the cropped square shows, nor the imagery provider or dates.",
-        "The statistics (180 new buildings last year, up 170 percent from 2021, 22 states, almost 50 in Virginia) are Cleanview figures, quoted second-hand via FlowingData.",
-        "The interactive scroll effect cannot be shown in a static square."
-      ],
-      "image_credit": "",
-      "facebook": "",
-      "instagram": "",
-      "x": "",
-      "alt_text": ""
-    },
-    "problems": {},
-    "image_url": ""
-  },
-  {
-    "item": {
-      "id": "tag:blogger.com,1999:blog-12158290.post-545600135298065099",
-      "source_id": "maps_mania",
-      "source_name": "Maps Mania",
-      "source_type": "maps",
-      "licence": "link_only",
-      "title": "Mapping the Spanish Election",
-      "link": "http://googlemapsmania.blogspot.com/2026/12/mapping-spanish-election.html",
-      "published": "2026-12-01T08:56:15+00:00",
-      "summary": "There are lots of different ways to map election results. You can colour each constituency according to the winning party, use proportional circles to show the number of votes, or create a cartogram in which the size of each area reflects its electoral importance. Spanish Election Maps by Joe Davies brings together an impressive collection of these approaches to mapping Spain's latest general election. Rather than offering just one or two views of the results, it provides eleven different map visualisations, each revealing a slightly different aspect of the electoral landscape. The collection includes some familiar mapping techniques, such as a choropleth view showing the winning party in each province, another showing support for an individual party, and a map of voter turnout. However, it also experiments with a number of less conventional approaches, such as a Dorling cartogram and a province tile map. One particularly interesting pattern that emerges from these different map views is the geographical distribution of support for the far-right VOX party. Vox has very weak support in northern Spain, particularly in Galicia and the Basque Country, much less than it does in parts of",
-      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9sMzeRXi89cec5ne1ES5NiCWs8InAkuAnBTok_10cZTjsIrJ5k2b3tHk1YPylkqtipmPd8KsnB4kcZ-orxxqrWeoSAChzPS051k60PxWXMWSVtxAvLkO0ObzwbXam4-QiPc9sNSRfiA4w77v2CR1O5QCg7s4sTG4tYciF-7SsSl8ErCf_F1SBuA/s1600/joewdavies.github.io_spanish-election-map_maps__map=winner&lang=en%20%281%29.png",
-      "credit_hint": "via Maps Mania",
-      "source_tag": "",
-      "page_text": "Spanish Election Maps by Joe Davies brings together an impressive collection of these approaches to mapping Spain's latest general election. Rather than offering just one or two views of the results, it provides eleven different map visualisations, each revealing a slightly different aspect of the electoral landscape.\nThe collection includes some familiar mapping techniques, such as a choropleth view showing the winning party in each province, another showing support for an individual party, and a map of voter turnout. However, it also experiments with a number of less conventional approaches, such as a Dorling cartogram and a province tile map.\nOne particularly interesting pattern that emerges from these different map views is the geographical distribution of support for the far-right VOX party. Vox has very weak support in northern Spain, particularly in Galicia and the Basque Country, much less than it does in parts of central and southern Spain.\nThis isn't simply a matter of the north being more left-wing. Regional identity and the politics of autonomy play an important role. In the Basque Country, the nationalist PNV and EH Bildu have deep political roots, while Galicia has its own established nationalist movement in the BNG. VOX's advocacy of a more centralised Spanish state and its opposition to regional nationalism make its message less attractive to many voters in these regions.\nThis geographical divide could also create difficulties for the People's Party (PP). It needs VOX's parliamentary support to govern, and may find itself relying on a party whose political priorities are particularly unpopular in some of the northern regions where the PP itself has considerable support. Any attempt to accommodate VOX's demands for greater centralisation, or its antithetical positions on regional languages and education, could put the PP in conflict with voters and regional governments it also needs to represent.\nUltimately, the strength of Joe Davies' Spanish Elections Maps is that it doesn't ask us to understand an election through a single map. By presenting eleven different cartographic perspectives on the same results, it allows us to explore not only who won, but where parties are strong, how votes are distributed and what the geographical patterns might tell us about the political divisions within Spain.",
-      "image_credit": "",
-      "image_licence": "",
-      "extra_images": [],
-      "images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9sMzeRXi89cec5ne1ES5NiCWs8InAkuAnBTok_10cZTjsIrJ5k2b3tHk1YPylkqtipmPd8KsnB4kcZ-orxxqrWeoSAChzPS051k60PxWXMWSVtxAvLkO0ObzwbXam4-QiPc9sNSRfiA4w77v2CR1O5QCg7s4sTG4tYciF-7SsSl8ErCf_F1SBuA/s1600/joewdavies.github.io_spanish-election-map_maps__map=winner&lang=en%20%281%29.png",
-          "label": ""
-        }
-      ],
-      "alt_images": [
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9sMzeRXi89cec5ne1ES5NiCWs8InAkuAnBTok_10cZTjsIrJ5k2b3tHk1YPylkqtipmPd8KsnB4kcZ-orxxqrWeoSAChzPS051k60PxWXMWSVtxAvLkO0ObzwbXam4-QiPc9sNSRfiA4w77v2CR1O5QCg7s4sTG4tYciF-7SsSl8ErCf_F1SBuA/w1200-h630-p-k-no-nu/joewdavies.github.io_spanish-election-map_maps__map=winner&lang=en%20%281%29.png",
-          "label": ""
-        },
-        {
-          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMofOnJSGWGCYi7SJDgm6B1TjTv004rBA6iGHcWSpzF3Wc84nwwBE5aawjIHq7yrVu-pfkpvIHDzzJ5-mLVeF6MVSFWrzLjDPslikO_tcN7IPBlO_4a97VWwAtXhHGc-n2jCV9/s400/earth.jpg",
-          "label": ""
-        }
-      ],
-      "origin_url": "https://joewdavies.github.io/spanish-election-map/maps/",
-      "fetch_page": true,
-      "square_path": "drafts/images/2026-12-02-7-mapping-the-spanish-election.jpg",
-      "image_note": "square crop, from 1486px of source width"
-    },
-    "score": 7.0,
-    "why": "Eleven different map views of Spain's election; a clever, interactive-style cartography showcase.",
-    "draft": {
-      "worth_posting": true,
-      "skip_reason": "",
-      "what_it_shows": "A crop from Joe Davies' interactive Spanish Election Maps, a collection of eleven visualisations of Spain's latest general election results. The views include a choropleth of the winning party by province, single-party support, voter turnout, a Dorling cartogram and a province tile map. Maps Mania singles out the weak VOX vote in northern Spain, particularly Galicia and the Basque Country.",
-      "uncertainties": [
-        "The source does not give the election date, only 'Spain's latest general election'. Check the map page before posting.",
-        "I cannot tell which of the eleven views is in the square crop, so the alt text is generic. Adjust it to match the image.",
-        "The source does not say what the colours mean or what data source the maps use.",
-        "The image licence is not stated and the reuse policy is link_only, so check before reposting the crop.",
-        "The VOX pattern and the explanation about regional identity are Maps Mania's reading, not stated by the map's maker. The posts attribute them to the blog.",
-        "Election topic: the captions stay descriptive, but check the tone before posting."
-      ],
-      "image_credit": "Map: Joe Davies via Maps Mania",
-      "facebook": "One Spanish general election, mapped eleven different ways.\n\nJoe Davies' collection goes beyond the winner-by-province choropleth, adding single-party support, turnout, a Dorling cartogram and a province tile map. Across the views, VOX support looks weak in Galicia and the Basque Country compared with parts of central and southern Spain. Maps Mania points to regional identity and autonomy politics, not just left versus right, as part of the reason.\n\nRead more: http://googlemapsmania.blogspot.com/2026/12/mapping-spanish-election.html\nMap: Joe Davies via Maps Mania\n#Geoawesome #Cartography #Elections #Spain #Dorling",
-      "instagram": "Eleven maps, one result: Spain's election looks different in every view.\n\nA Dorling cartogram and a province tile map sit alongside the familiar choropleths for winning party, single-party support and turnout. The pattern that stands out is VOX: very weak in Galicia and the Basque Country, stronger in parts of central and southern Spain.\n\nFind out more: http://googlemapsmania.blogspot.com/2026/12/mapping-spanish-election.html\nMap: Joe Davies via Maps Mania\n#Geoawesome #Spain #Dataviz #Cartogram #Maps",
-      "x": "From choropleth to Dorling cartogram to province tile map: eleven views of one Spanish election. VOX is weakest in Galicia and the Basque Country.\nhttp://googlemapsmania.blogspot.com/2026/12/mapping-spanish-election.html\nMap: Joe Davies via Maps Mania\n#Geoawesome #Cartography #Spain",
-      "alt_text": "A map of Spain divided into provinces and coloured by general election results, from an interactive collection of eleven election maps."
-    },
-    "problems": {},
-    "image_url": "https://raw.githubusercontent.com/walczakagh/geoawesome-social-agent/main/drafts/images/2026-12-02-7-mapping-the-spanish-election.jpg"
-  },
-  {
-    "item": {
-      "id": "https://wfca.com/fire-map/oklahoma/apperson?name=APPERSON",
-      "source_id": "google_alerts_2",
-      "source_name": "Google Alerts #2",
-      "source_type": "alerts",
-      "licence": "link_only",
-      "title": "Tracking the Apperson Fire in Oklahoma | WFCA Fire Map",
-      "link": "https://wfca.com/fire-map/oklahoma/apperson?name=APPERSON",
-      "published": "2026-12-01T15:01:58+00:00",
-      "summary": "Turkey 26Started Nov 27 · Updated 3d ago. 5 mi. MapLibre . MenuOpen the menu and map settings. FiresBrowse active fires on the map. WFCA Fire Map ...",
-      "image_url": "",
-      "credit_hint": "",
-      "source_tag": "",
-      "page_text": "The Apperson fire in Osage, Oklahoma is currently 311 acres and 50% contained.",
-      "image_credit": "",
-      "image_licence": "",
-      "extra_images": [],
-      "images": [],
-      "alt_images": [],
-      "origin_url": "",
-      "fetch_page": true,
-      "square_path": "",
-      "image_note": "no image found on the page"
-    },
-    "score": 6.0,
-    "why": "Live wildfire tracker map with fire perimeter; disaster topic, no image though.",
-    "draft": {
-      "worth_posting": false,
-      "skip_reason": "No image was found on the page and the only text is one line (Apperson fire, Osage, Oklahoma, 311 acres, 50% contained), so there is no striking visual to repost and nothing more could be said without guessing.",
-      "what_it_shows": "A WFCA fire map page for the Apperson Fire in Osage, Oklahoma. The only information given is that the fire is currently 311 acres and 50% contained. No image, map data, sensor, date or colour legend is available from the page.",
-      "uncertainties": [
-        "No image found on the page, so there is nothing to crop into a square",
-        "No image credit or licence stated; the source is link_only, so reuse of the visual is not permitted anyway",
-        "No date for the 311 acres / 50% containment figures; they are described as current at an unknown time",
-        "No information on the map layers, data source (satellite, aerial, agency perimeter) or what the colours mean",
-        "Cause and exact location within Osage, Oklahoma are not stated"
+        "No image found on the page, so there is no square to post",
+        "Source type is link_only (Google Alert), so reuse of any visual is not permitted",
+        "No image credit or licence stated; the page publisher would be WFCA",
+        "Page gives no data source, date or time for the 30-acre figure, and acreage for an active fire will change",
+        "Unclear whether 'Shelby, Texas' refers to Shelby County",
+        "Nothing about the map's features (layers, perimeters, hotspots) is described in the page text"
       ],
       "image_credit": "",
       "facebook": "",
