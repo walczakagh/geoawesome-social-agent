@@ -32,6 +32,15 @@ The workflow posts with a Facebook Page access token in the secret `META_PAGE_TO
 
 **The Meta app must be in Live mode.** While the app that issued `META_PAGE_TOKEN` is in Development mode, Facebook shows the posts it publishes only to people with a role on the app: they go out without an error but reach almost no one. Between 17 October and 2 November 2026, 45 agent posts got 124 Facebook views in total while their Instagram versions got 41,422. Check at developers.facebook.com → My Apps → the app → App Mode in the top bar. To test a post, open it in a private browser window without logging in.
 
+### Carousels
+
+To post a carousel (for example slides made in Canva), edit the post's section in the daily issue: add a line that starts with `Carousel`, then drag 2 to 10 slide images into the issue, in order. Edit the Facebook and Instagram text as usual; Instagram text ends with "link in bio". Tick the publish box. The queue comment says "carousel, N slides". At the slot the run posts an Instagram carousel and a Facebook multi-photo post with the same slides.
+
+- Without the `Carousel` line, a hand-attached image still replaces the single square as before.
+- Slides keep their shape instead of being cropped square. Export every slide at the same size (1080x1350 works): Instagram shows all slides in the shape of the first. Shapes outside 4:5 to 1.91:1 are padded with white.
+- Editing the slides after queueing replaces them; unticking cancels the post.
+- Instagram alt text is not set on carousels.
+
 ## Timing: cron-job.org starts the workflows
 
 GitHub's built-in timer is unreliable on free accounts (runs start hours late or not at all), so a free cron-job.org account starts both workflows on time through GitHub's API:

@@ -449,3 +449,110 @@ def test_issue_without_youtube_box_still_parses():
     p = publish.parse_issue(body)["2026-11-20-1-atacama"]
     assert p["texts"]["facebook"].startswith("FB hook") and p["texts"]["x"].startswith("X hook")
     assert p["texts"]["instagram"].startswith("IG hook")
+
+
+# ---------------------------------------------------------------- carousels
+
+def carousel_body(marker=True, slides=("a1", "b2", "c3"), checked=True):
+    box = "x" if checked else " "
+    imgs = "\n".join(f'<img width="1080" src="https://github.com/user-attachments/assets/{s}" />' for s in slides)
+    return ("## 1. Quiz\n\n<!-- post:2026-12-03-1-quiz -->\n"
+            f"- [{box}] **Publish on Facebook + Instagram**\n\n"
+            "[Download square image](https://raw.githubusercontent.com/o/r/main/drafts/images/q.jpg)\n\n"
+            + ("Carousel: slides in order\n\n" if marker else "") + imgs + "\n\n"
+            "**Facebook**\n\n```text\nFB hook.\n\nRead more: https://x/1\n```\n\n"
+            "**Instagram**\n\n```text\nIG hook.\n\nSee all slides, link in bio.\n```\n\n"
+            "**Alt text:** A quiz.\n\n---\n")
+
+
+def test_carousel_needs_marker_and_two_slides():
+    pid = "2026-12-03-1-quiz"
+    p = publish.parse_issue(carousel_body())[pid]
+    assert p["image_urls"] == [f"https://github.com/user-attachments/assets/{s}" for s in ("a1", "b2", "c3")]
+    # two images without the marker stay a single image (an old replacement must not become a carousel)
+    assert publish.parse_issue(carousel_body(marker=False))[pid]["image_urls"] == []
+    # one slide is not a carousel
+    assert publish.parse_issue(carousel_body(slides=("a1",)))[pid]["image_urls"] == []
+    # the word in a caption box does not switch the mode on
+    body = carousel_body(marker=False).replace("FB hook.", "Carousel of maps.")
+    assert publish.parse_issue(body)[pid]["image_urls"] == []
+    # at most ten slides
+    many = tuple(f"s{i}" for i in range(14))
+    assert len(publish.parse_issue(carousel_body(slides=many))[pid]["image_urls"]) == 10
+
+
+def test_localise_slide_keeps_shape_and_pads_out_of_range(tmp_path, monkeypatch):
+    import io
+    from PIL import Image
+
+    def fake(size):
+        buf = io.BytesIO()
+        Image.new("RGB", size, (10, 20, 30)).save(buf, "PNG")
+
+        class R:
+            status_code, content = 200, buf.getvalue()
+            def raise_for_status(self): pass
+
+        class H:
+            def get(self, *a, **k): return R()
+        return H()
+
+    monkeypatch.setattr(publish, "ROOT", tmp_path)
+    url = publish.localise_slide("p", 0, "https://github.com/user-attachments/assets/x", http=fake((1080, 1350)))
+    assert "-c1-r" in url and Image.open(tmp_path / url).size == (1080, 1350)       # kept as it was
+    url = publish.localise_slide("p", 1, "https://github.com/user-attachments/assets/y", http=fake((500, 1200)))
+    assert Image.open(tmp_path / url).size == (500, 625)                            # padded to 4:5
+    url = publish.localise_slide("p", 2, "https://github.com/user-attachments/assets/z", http=fake((3000, 1000)))
+    assert Image.open(tmp_path / url).size[0] == 1440                               # scaled down
+
+
+def test_enqueue_and_publish_a_carousel():
+    now = datetime(2026, 12, 3, 8, 0, tzinfo=timezone.utc)
+    queue, pub = [], {}
+    seen = []
+    slides = lambda pid, urls: seen.append(list(urls)) or [f"https://raw/{pid}-c{i}.jpg" for i in range(len(urls))]
+    queued, _ = publish.enqueue(9, carousel_body(), now, CFG, queue, pub, localise_slides=slides)
+    assert "carousel, 3 slides" in queued[0] and len(seen) == 1
+    assert queue[0]["image_urls"] == [f"https://raw/2026-12-03-1-quiz-c{i}.jpg" for i in range(3)]
+    publish.enqueue(9, carousel_body(), now, CFG, queue, pub, localise_slides=slides)
+    assert len(seen) == 1                                                            # not converted twice
+    lines, _ = publish.enqueue(9, carousel_body(slides=("a1", "b2")), now, CFG, queue, pub, localise_slides=slides)
+    assert "slides updated (2)" in lines[0] and len(queue[0]["image_urls"]) == 2
+
+    class CarouselMeta(FakeMeta):
+        def facebook_album(self, page, urls, cap):
+            self.calls.append(("fb-album", urls, cap))
+            return "https://www.facebook.com/1_3"
+
+        def instagram_carousel(self, ig, urls, cap):
+            self.calls.append(("ig-carousel", urls, cap))
+            return "https://www.instagram.com/p/car/"
+
+    meta, gh = CarouselMeta(), FakeGH(carousel_body(slides=("a1", "b2")))
+    publish.run_due(datetime.fromisoformat(queue[0]["slot"]), CFG, queue, pub, gh, meta, "IG")
+    assert [c[0] for c in meta.calls] == ["fb-album", "ig-carousel"]
+    assert meta.calls[0][1] == meta.calls[1][1] and len(meta.calls[0][1]) == 2
+    assert meta.calls[1][2].endswith("link in bio.") and not queue
+    assert pub["2026-12-03-1-quiz"]["instagram"] == "https://www.instagram.com/p/car/"
+
+
+def test_meta_instagram_carousel_flow():
+    http = FakeHTTP([{"id": "K1"}, {"status_code": "FINISHED"}, {"id": "K2"}, {"status_code": "IN_PROGRESS"},
+                     {"status_code": "FINISHED"}, {"id": "C1"}, {"status_code": "FINISHED"}, {"id": "M1"},
+                     {"permalink": "https://www.instagram.com/p/car/"}])
+    m = publish.Meta("T", "v26.0", http=http, sleep=lambda s: None)
+    assert m.instagram_carousel("IG", ["https://a", "https://b"], "cap") == "https://www.instagram.com/p/car/"
+    posts = [s for s in http.seen if s[0] == "POST"]
+    assert posts[0][2]["is_carousel_item"] == "true" and posts[1][2]["image_url"] == "https://b"
+    assert posts[2][2]["media_type"] == "CAROUSEL" and posts[2][2]["children"] == "K1,K2"
+    assert posts[3][1].endswith("/IG/media_publish") and posts[3][2]["creation_id"] == "C1"
+
+
+def test_meta_facebook_album_flow():
+    http = FakeHTTP([{"id": "P1"}, {"id": "P2"}, {"id": "PAGE_99"}])
+    m = publish.Meta("T", "v26.0", http=http)
+    assert m.facebook_album("PAGE", ["https://a", "https://b"], "cap") == "https://www.facebook.com/PAGE_99"
+    assert http.seen[0][2]["published"] == "false"
+    feed = http.seen[2]
+    assert feed[1].endswith("/PAGE/feed") and feed[2]["message"] == "cap"
+    assert feed[2]["attached_media[0]"] == '{"media_fbid": "P1"}' and "attached_media[1]" in feed[2]

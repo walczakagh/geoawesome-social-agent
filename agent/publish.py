@@ -17,6 +17,11 @@ How it works
   replaces the agent's square. Meta cannot use those links directly (PNG,
   redirects, odd sizes), so the run downloads it, makes a 1080x1080 JPEG in
   drafts/images/ and posts that.
+- A carousel: put a line "Carousel" in the post's section and drag 2 to 10
+  slides (for example Canva exports) into the issue in order. They are posted
+  as an Instagram carousel and a Facebook multi-photo post. Slides keep their
+  shape (no square crop); Instagram shows every slide in the shape of the first
+  one, so export all slides at the same size, such as 1080x1350.
 - The agent's own square (not an attachment) is re-hashed from whatever
   bytes are on disk every time a post is due, so a file replaced in place
   under its original filename - e.g. GitHub's web "Add files via upload",
@@ -63,12 +68,15 @@ _IMAGE = re.compile(r"\[Download [^\]\n]*?image\]\((\S+?)\)", re.I)
 _EMBED = re.compile(r'<img\b[^>]*?\bsrc="([^"]+)"|!\[[^\]\n]*\]\((\S+?)\)')
 _ATTACHMENT = re.compile(r"github\.com/user-attachments/|user-images\.githubusercontent\.com/")
 _ALT = re.compile(r"\*\*Alt text:\*\*\s*(.+)")
+# a line that starts with the word Carousel switches the post to carousel mode
+_CAROUSEL = re.compile(r"^\s*(?:<!--\s*)?(?:\*\*)?carousel\b", re.I | re.M)
+MAX_SLIDES = 10
 _TITLE = re.compile(r"^## \d+\. (.+)$", re.M)
 
 
 def parse_issue(body: str) -> dict[str, dict]:
     """{post_id: {checked, title, texts{facebook,instagram,youtube,x}, caption,
-    image_url, alt_text}} for every post in the issue that carries a publish box.
+    image_url, image_urls (carousel slides, else []), alt_text}} for every post in the issue that carries a publish box.
     `caption` is the Facebook text (kept for older callers)."""
     body = (body or "").replace("\r\n", "\n")
     marks = list(_MARK.finditer(body))
@@ -96,9 +104,26 @@ def parse_issue(body: str) -> dict[str, dict]:
             "texts": texts,
             "caption": texts["facebook"],
             "image_url": pick_image(chunk),
+            "image_urls": pick_carousel(chunk),
             "alt_text": alt.group(1).strip() if alt else "",
         }
     return posts
+
+
+def pick_carousel(chunk: str) -> list[str]:
+    """Slide URLs, in order, when the section has a "Carousel" line and at
+    least two images attached by hand; otherwise []. Caption boxes are ignored
+    when looking for the marker. Only hand-attached images count, so the
+    agent's own square never turns a post into a carousel by accident."""
+    plain = re.sub(r"```.*?```", "", chunk, flags=re.S)
+    if not _CAROUSEL.search(plain):
+        return []
+    urls: list[str] = []
+    for a, b in _EMBED.findall(plain):
+        u = a or b
+        if _ATTACHMENT.search(u) and u not in urls:
+            urls.append(u)
+    return urls[:MAX_SLIDES] if len(urls) >= 2 else []
 
 
 def pick_image(chunk: str) -> str:
@@ -148,6 +173,43 @@ def localise_image(post_id: str, url: str, http=None) -> str:
     out = ROOT / rel
     out.parent.mkdir(parents=True, exist_ok=True)
     square.save(out, "JPEG", quality=90, optimize=True, progressive=True)
+    return image_urls(rel)[1]
+
+
+def localise_slide(post_id: str, idx: int, url: str, http=None) -> str:
+    """Download one carousel slide and write it to drafts/images/ as a JPEG that
+    keeps its shape (no square crop). Anything outside Instagram's 4:5 to 1.91:1
+    range is padded with white to the nearest allowed shape; very wide files are
+    scaled to 1440 px. Returns the public raw URL, named with a hash of the source."""
+    from PIL import Image, ImageOps
+    from .review import image_urls
+
+    http = http or requests
+    headers = {"User-Agent": "geoawesome-social-agent"}
+    r = http.get(url, headers=headers, timeout=60, allow_redirects=True)
+    if r.status_code in (401, 403, 404) and os.environ.get("GITHUB_TOKEN"):
+        r = http.get(url, timeout=60, allow_redirects=True,
+                     headers={**headers, "Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}"})
+    r.raise_for_status()
+    pic = ImageOps.exif_transpose(Image.open(io.BytesIO(r.content)))
+    if pic.mode != "RGB":
+        bg = Image.new("RGB", pic.size, "white")
+        pic = pic.convert("RGBA")
+        bg.paste(pic, mask=pic.split()[-1])
+        pic = bg
+    w, h = pic.size
+    ratio = w / h
+    if ratio < 0.8 or ratio > 1.91:
+        tw, th = (w, round(w / 0.8)) if ratio < 0.8 else (round(h * 1.91), h)
+        canvas = Image.new("RGB", (tw, th), "white")
+        canvas.paste(pic, ((tw - w) // 2, (th - h) // 2))
+        pic = canvas
+    if pic.width > 1440:
+        pic = pic.resize((1440, round(pic.height * 1440 / pic.width)), Image.LANCZOS)
+    rel = f"drafts/images/{post_id}-c{idx + 1}-r{hashlib.sha1(url.encode()).hexdigest()[:8]}.jpg"
+    out = ROOT / rel
+    out.parent.mkdir(parents=True, exist_ok=True)
+    pic.save(out, "JPEG", quality=90, optimize=True, progressive=True)
     return image_urls(rel)[1]
 
 
@@ -283,12 +345,15 @@ def local_label(t: datetime | str, cfg: dict) -> str:
 
 def enqueue(issue: int, body: str, now: datetime, cfg: dict,
             queue: list[dict], published: dict, rng=random,
-            warn: bool = True, localise=None) -> tuple[list[str], list[str]]:
+            warn: bool = True, localise=None,
+            localise_slides=None) -> tuple[list[str], list[str]]:
     """Queue newly ticked posts, drop unticked ones. Mutates queue.
     Returns (queued lines, cancelled lines) for the issue comment.
     `warn` False (the 10-minute sweep) keeps problems out of the comment, so a
     post that cannot be queued is reported once, on the issue edit, not every run."""
     localise = localise or localise_image
+    localise_slides = localise_slides or (lambda pid, urls: [localise_slide(pid, i, u)
+                                                              for i, u in enumerate(urls)])
     posts = parse_issue(body)
     queued, cancelled = [], []
     in_queue = {q["post_id"]: q for q in queue}
@@ -296,7 +361,18 @@ def enqueue(issue: int, body: str, now: datetime, cfg: dict,
         tried = pid in published  # published, or failed after all retries: never re-queue
         if p["checked"] and pid in in_queue and not tried:
             q = in_queue[pid]  # image swapped in the issue after queueing
-            if p["image_url"] and p["image_url"] != q.get("image_src", p["image_url"]):
+            if p["image_urls"]:
+                if p["image_urls"] != q.get("image_srcs"):
+                    try:
+                        q["image_urls"] = localise_slides(pid, p["image_urls"])
+                        q["image_srcs"] = p["image_urls"]
+                        queued.append(f"- **{p['title']}**: carousel slides updated "
+                                      f"({len(p['image_urls'])}), still {local_label(q['slot'], cfg)}")
+                    except Exception as exc:
+                        if warn:
+                            queued.append(f"- ⚠️ **{p['title']}**: new slides could not be "
+                                          f"used ({str(exc)[:200]}), keeping the old ones")
+            elif p["image_url"] and p["image_url"] != q.get("image_src", p["image_url"]):
                 try:
                     q["image_url"] = _image_for(pid, p["image_url"], localise)
                     q["image_src"] = p["image_url"]
@@ -312,8 +388,13 @@ def enqueue(issue: int, body: str, now: datetime, cfg: dict,
                 if warn:
                     queued.append(f"- ⚠️ **{p['title']}**: no {' or '.join(missing)} found, not queued")
                 continue
+            slides = []
             try:
-                image = _image_for(pid, p["image_url"], localise)
+                if p["image_urls"]:
+                    slides = localise_slides(pid, p["image_urls"])
+                    image = slides[0]
+                else:
+                    image = _image_for(pid, p["image_url"], localise)
             except Exception as exc:
                 if warn:
                     queued.append(f"- ⚠️ **{p['title']}**: image could not be downloaded or "
@@ -326,8 +407,11 @@ def enqueue(issue: int, body: str, now: datetime, cfg: dict,
                      "image_src": p["image_url"]}
             if image != p["image_url"]:
                 entry["image_url"] = image
+            if slides:
+                entry["image_srcs"], entry["image_urls"] = p["image_urls"], slides
             queue.append(entry)
-            queued.append(f"- **{p['title']}**: {local_label(slot, cfg)}")
+            kind = f" (carousel, {len(slides)} slides)" if slides else ""
+            queued.append(f"- **{p['title']}**{kind}: {local_label(slot, cfg)}")
         elif not p["checked"] and pid in in_queue:
             queue[:] = [q for q in queue if q["post_id"] != pid]
             cancelled.append(f"- **{p['title']}**: cancelled")
@@ -367,6 +451,40 @@ class Meta:
         """Photo post on the Page; returns its URL."""
         d = self._call("POST", f"{page_id}/photos", {"url": image_url, "caption": caption})
         return f"https://www.facebook.com/{d.get('post_id') or d['id']}"
+
+    def facebook_album(self, page_id: str, image_urls: list[str], caption: str) -> str:
+        """Multi-photo post on the Page: each photo is uploaded unpublished, then
+        one feed post attaches them in order. Returns its URL."""
+        ids = [self._call("POST", f"{page_id}/photos", {"url": u, "published": "false"})["id"]
+               for u in image_urls]
+        params = {"message": caption}
+        for i, pid in enumerate(ids):
+            params[f"attached_media[{i}]"] = json.dumps({"media_fbid": pid})
+        d = self._call("POST", f"{page_id}/feed", params)
+        return f"https://www.facebook.com/{d['id']}"
+
+    def _wait_ready(self, cid: str, what: str) -> None:
+        for _ in range(30):  # Instagram fetches and processes the media first (Meta: poll up to 5 min)
+            status = self._call("GET", cid, {"fields": "status_code"}).get("status_code")
+            if status == "FINISHED":
+                return
+            if status in ("ERROR", "EXPIRED"):
+                raise MetaError(f"Instagram could not process the {what} ({status})")
+            self.sleep(10)
+        raise MetaError(f"Instagram {what} still processing after 5 minutes")
+
+    def instagram_carousel(self, ig_id: str, image_urls: list[str], caption: str) -> str:
+        """Carousel post on Instagram (2 to 10 images); returns its permalink."""
+        kids = []
+        for u in image_urls:
+            cid = self._call("POST", f"{ig_id}/media", {"image_url": u, "is_carousel_item": "true"})["id"]
+            self._wait_ready(cid, "slide")
+            kids.append(cid)
+        cid = self._call("POST", f"{ig_id}/media", {"media_type": "CAROUSEL", "children": ",".join(kids),
+                                                    "caption": caption})["id"]
+        self._wait_ready(cid, "carousel")
+        mid = self._call("POST", f"{ig_id}/media_publish", {"creation_id": cid})["id"]
+        return self._call("GET", mid, {"fields": "permalink"}).get("permalink", f"instagram media {mid}")
 
     def instagram_photo(self, ig_id: str, image_url: str, caption: str, alt: str = "") -> str:
         """Feed post on Instagram; returns its permalink."""
@@ -455,8 +573,25 @@ def run_due(now: datetime, cfg: dict, queue: list[dict], published: dict,
         if not post or not post["checked"]:
             queue.remove(q)
             continue
-        own_rel = _own_image_path(post["image_url"])
-        if own_rel:
+        carousel = post["image_urls"]
+        if carousel:
+            if q.get("image_urls") and q.get("image_srcs") == carousel:
+                carousel = q["image_urls"]
+            else:
+                try:
+                    carousel = q["image_urls"] = [localise_slide(pid, i, u) for i, u in enumerate(carousel)]
+                    q["image_srcs"] = post["image_urls"]
+                    if push:
+                        push()
+                except Exception as exc:
+                    print(f"[publish] {pid}: slide conversion failed: {exc}")
+                    carousel = []
+            if carousel:
+                post["image_url"] = carousel[0]
+        own_rel = None if post["image_urls"] else _own_image_path(post["image_url"])
+        if post["image_urls"]:
+            pass
+        elif own_rel:
             fresh = _refresh_local_image(pid, own_rel)
             if fresh and fresh != q.get("image_url"):
                 post["image_url"], q["image_url"] = fresh, fresh
@@ -485,9 +620,15 @@ def run_due(now: datetime, cfg: dict, queue: list[dict], published: dict,
                 continue
             rec["attempts"][net] = tries + 1
             try:
-                if net == "facebook":
+                if post["image_urls"] and not carousel:
+                    raise MetaError("carousel slides could not be converted")
+                if net == "facebook" and carousel:
+                    rec[net] = meta.facebook_album(page_id, carousel, post["texts"]["facebook"])
+                elif net == "facebook":
                     rec[net] = meta.facebook_photo(page_id, post["image_url"],
                                                    post["texts"]["facebook"])
+                elif net == "instagram" and carousel:
+                    rec[net] = meta.instagram_carousel(ig_id, carousel, post["texts"]["instagram"])
                 elif net == "instagram":
                     rec[net] = meta.instagram_photo(ig_id, post["image_url"],
                                                     post["texts"]["instagram"],
