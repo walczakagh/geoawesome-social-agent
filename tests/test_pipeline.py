@@ -40,7 +40,7 @@ GOOD = {
                 f"Read more: {LINK}\n\n{CREDIT}\n\n#Sentinel2 #Namibia #Copernicus #Africa #Geoawesome",
     "instagram": "Etosha Pan: 4760 sq km of salt seen from orbit.\n\n"
                  "Red here means vegetation, not fire.\n\n"
-                 f"Full story: {LINK}\n\n{CREDIT}\n\n#Sentinel2 #Namibia #Salt #Geoawesome",
+                 f"See the full-size scene, link in bio.\n\n{CREDIT}\n\n#Sentinel2 #Namibia #Salt #Geoawesome",
     "youtube": "Near-infrared turns Namibia's grasslands red around a 130 km salt pan.\n\n"
                "Copernicus Sentinel-2 acquired this false-colour scene on 5 April 2026; the white "
                "is salt, blue tones are water with sediment.\n\n"
@@ -165,6 +165,15 @@ def test_identical_hooks_across_platforms_are_flagged():
     d = dict(GOOD, instagram=GOOD["facebook"].replace("Read more:", "Full story:"))
     p = checks.check_draft(d, RULES, LINK)
     assert any("same sentence as facebook" in x for x in p["instagram"])
+
+
+def test_cta_verbs_and_instagram_link_in_bio():
+    fb = GOOD["facebook"].replace("Read more:", "Compare the bands:")
+    assert "facebook" not in checks.check_draft(dict(GOOD, facebook=fb), RULES, LINK)
+    ig = GOOD["instagram"].replace("See the full-size scene, link in bio.", "Full story: " + LINK)
+    assert any("link in bio" in x for x in checks.check_draft(dict(GOOD, instagram=ig), RULES, LINK)["instagram"])
+    fb_bio = GOOD["facebook"].replace(f"Read more: {LINK}", "See the scene, link in bio.")
+    assert any("link in bio" in x for x in checks.check_draft(dict(GOOD, facebook=fb_bio), RULES, LINK)["facebook"])
 
 
 def test_x_length_counts_links_as_23():
