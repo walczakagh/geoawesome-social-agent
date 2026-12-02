@@ -61,6 +61,21 @@ cta_options:
   - "Full story:"
   - "Watch:"
 
+# Benefit-led CTA lines (added 2 Dec 2026): a line may also start with one of
+# these verbs, followed by what the reader gets and the link. One action per
+# post. Instagram captions end with "link in bio" instead of a URL.
+cta_verbs:
+  - "Read "
+  - "See "
+  - "Compare "
+  - "Grab "
+  - "Check "
+  - "Try "
+  - "Find out "
+  - "Watch "
+  - "Learn "
+  - "Discover "
+
 # Hashtags: Facebook posts with 5 hashtags reached 1.12x a typical post in
 # 2025-2026, those with 3 or 4 about 0.7x (part of this may be the 2026 caption
 # style, which used 5). Instagram 4-5 hashtags about 1.05x, 0-2 0.91x.

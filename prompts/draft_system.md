@@ -17,7 +17,7 @@ Facebook and Instagram each follow this shape, separated by blank lines:
 
 1. HOOK: one sentence. A striking fact, number or framing taken from the source, written as a statement. Never a question. No filler.
 2. BODY: what the image shows and why it is interesting for people who work with geodata.
-3. CTA line: one of "Read more:", "Find out more:", "Learn more:", "Full story:" followed by the source LINK on the same line. Use a different CTA phrase in each version. Never "link in bio".
+3. CTA line, one action only, with a different line in each version. Lead with what the reader gets and start with a strong verb (Read, See, Compare, Grab, Check, Try, Find out, Watch, Learn), or use a fixed label ("Read more:", "Find out more:", "Learn more:", "Full story:"). Facebook: the line carries the source LINK, e.g. "Compare all five browsers: LINK" or "Read the source: LINK". Instagram: the same kind of line with no URL, ending "link in bio", e.g. "See the full test area, link in bio."
 4. Credit line starting "Image:" (or "Map:" for a map), using the credit from the source material verbatim. For a map featured on a blog, credit the map's maker or site and the blog, e.g. "Map: skyviewer.app via Maps Mania".
 5. Hashtag line: 5 hashtags on Facebook, 4 or 5 on Instagram, single words only (#Landsat, #Floods, #Sentinel2, #Cartography), never joined phrases like #RemoteSensing or #ClimateChange. #Geoawesome is always one of them. Change at least one tag between versions.
 

@@ -41,17 +41,21 @@ def check_text(kind: str, text: str, rules: dict, link: str) -> list[str]:
             problems.append(f'opens with "{opener}"')
     if kind in rules.get("no_question_hook", []) and lines[0].rstrip().endswith("?"):
         problems.append("hook is a question; make it a statement")
-    if "link in bio" in low:
+    if "link in bio" in low and kind != "instagram":
         problems.append('says "link in bio" (use the direct link)')
 
     # Link
-    if link not in text:
+    if kind == "instagram":
+        # Instagram captions are not clickable: the CTA line points to the bio.
+        if not any("link in bio" in l.lower() for l in lines):
+            problems.append('no CTA line ending "link in bio"')
+    elif link not in text:
         problems.append("source link missing")
     elif kind == "x":
         if not any(l == link for l in lines):
             problems.append("link is not on its own line")
     else:
-        ctas = rules["cta_options"]
+        ctas = list(rules["cta_options"]) + list(rules.get("cta_verbs", []))
         cta = [l for l in lines if any(l.startswith(c) for c in ctas)]
         if not cta:
             problems.append("no CTA line (" + " / ".join(ctas) + ")")
