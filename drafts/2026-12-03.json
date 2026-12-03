@@ -1,0 +1,430 @@
+[
+  {
+    "item": {
+      "id": "https://science.nasa.gov/?p=1530965",
+      "source_id": "nasa_eo",
+      "source_name": "NASA Earth Observatory",
+      "source_type": "eo_imagery",
+      "licence": "reuse",
+      "title": "America’s First Homestead Claim",
+      "link": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+      "published": "2026-12-03T05:01:00+00:00",
+      "summary": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005.jpg?w=1440&h=1459&fit=clip",
+      "credit_hint": "NASA Earth Observatory",
+      "source_tag": "@NASAEarth",
+      "page_text": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005.jpg?w=1440&h=1459&fit=clip",
+          "label": ""
+        }
+      ],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "drafts/images/2026-12-03-1-america-s-first-homestead-claim.jpg",
+      "image_note": "square crop, from 1440px of source width"
+    },
+    "score": 8.0,
+    "why": "Landsat-style Great Plains imagery showing Homestead Act grid; striking pattern, NASA Earth Observatory credit.",
+    "draft": {
+      "worth_posting": true,
+      "skip_reason": "",
+      "what_it_shows": "A NASA Earth Observatory image titled \"America's First Homestead Claim\". Per the page text, the rectangular grid covering parts of the U.S. Great Plains is partly the result of the Homestead Act of 1862. The source gives no sensor, date, location or colour explanation.",
+      "uncertainties": [
+        "Sensor, acquisition date and exact location are not stated in the source text",
+        "The source text is one sentence, so what the image focuses on (one claim site or a wider grid) is unknown; check the image before posting",
+        "No explanation of colours (true colour vs. false colour) is given",
+        "Image credit was not found on the page; \"NASA Earth Observatory\" is the fallback and the licence is not stated on the page",
+        "The text says only 'partly the result' of the Homestead Act, so the captions keep that hedge"
+      ],
+      "image_credit": "Image: NASA Earth Observatory",
+      "facebook": "The rectangular grid across parts of the U.S. Great Plains is partly a legacy of the Homestead Act of 1862.\n\nNASA Earth Observatory's image, titled \"America's First Homestead Claim\", shows that pattern from above. For anyone working with land survey or parcel data, it is a clear case of a law leaving a geometry you can still see in the landscape.\n\nRead the source: https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/\n\nImage: NASA Earth Observatory\n\n#Geoawesome #Satellite #Agriculture #History #NASA",
+      "instagram": "Part of the Great Plains grid traces back to the Homestead Act of 1862.\n\nThis NASA Earth Observatory image, titled \"America's First Homestead Claim\", picks out the rectangular pattern of the land from orbit. Straight boundaries and square corners are rarely natural: here they are partly the result of policy, drawn onto the ground. Worth a look if you work with cadastral or land-cover data.\n\nSee the full story, link in bio.\n\nImage: NASA Earth Observatory\n\n#Geoawesome #NASA #Landscape #Cartography",
+      "x": "A law from 1862 is partly behind the grid on the Great Plains.\nhttps://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/\nImage: NASA Earth Observatory\n#Geoawesome #Satellite #History",
+      "alt_text": "Satellite image of a rectangular grid of land parcels on the U.S. Great Plains."
+    },
+    "problems": {},
+    "image_url": "https://raw.githubusercontent.com/walczakagh/geoawesome-social-agent/main/drafts/images/2026-12-03-1-america-s-first-homestead-claim.jpg"
+  },
+  {
+    "item": {
+      "id": "https://www.tiktok.com/@mapzimus/video/7714123141567597854",
+      "source_id": "google_alerts_3",
+      "source_name": "Google Alerts #3",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "The Tail of the Dragon, from Sentinel-2 satellite imagery. US 129 from... | TikTok",
+      "link": "https://www.tiktok.com/@mapzimus/video/7714123141567597854",
+      "published": "2026-12-02T15:03:39+00:00",
+      "summary": "TikTok video from mapzimus (@mapzimus): “The Tail of the Dragon, from Sentinel-2 satellite imagery. US 129 from Deals Gap, North Carolina into ...",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 7.0,
+    "why": "Sentinel-2 view of the Tail of the Dragon road; striking, map-savvy visual with a clear place.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image was found on the page (a TikTok video, reuse policy link_only), the credit is not stated and the page text is cut off mid-sentence, so a square and caption could not be made without guessing.",
+      "what_it_shows": "A TikTok video by mapzimus (@mapzimus) showing the Tail of the Dragon, US 129 from Deals Gap, North Carolina, in Sentinel-2 satellite imagery. The page text is truncated after 'into ...', so the end of the route, the date and the band combination are not given.",
+      "uncertainties": [
+        "No image available to build the 1080x1080 square; the source is a video and reuse is link_only",
+        "Image credit not found on the page; only the TikTok handle @mapzimus is visible",
+        "Page text is truncated, so the full route description is missing",
+        "Sentinel-2 acquisition date, band combination and resolution are not stated",
+        "Image licence not stated"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://www.facebook.com/milanjanosovscience/videos/downtown-vancouver-as-an-airborne-lidar-survey-measured-it-this-is-the-1-m-surfa/1891108752023925/",
+      "source_id": "google_alerts_4",
+      "source_name": "Google Alerts #4",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Downtown Vancouver as an airborne lidar survey measured it. This is the 1 m surface model ...",
+      "link": "https://www.facebook.com/milanjanosovscience/videos/downtown-vancouver-as-an-airborne-lidar-survey-measured-it-this-is-the-1-m-surfa/1891108752023925/",
+      "published": "2026-12-02T20:07:26+00:00",
+      "summary": "This is the 1 m surface model of the downtown peninsula from the 2016 Lower Mainland lidar survey , rendered as a relief with a lamp swept across it.",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/941172567_1120512381024344_3601827072538297129_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=-jDU20J6KeUQ7kNvwFez7nQ&_nc_oc=AdpjEqNHG1yOq0PT-H5MqIXTolD86kxSkhQAZFP4lvNl1yQ2L-fz2G-WkSB8J4LYXfM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=qVdt3vYyCRneae2ZsM3gTQ&_nc_ss=7030f&oh=00_AQXG05Zxvy047_fJJCm9JbrIK5InalA7rIokCNgsuTerZA&oe=6B16E5F4",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/941172567_1120512381024344_3601827072538297129_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=-jDU20J6KeUQ7kNvwFez7nQ&_nc_oc=AdpjEqNHG1yOq0PT-H5MqIXTolD86kxSkhQAZFP4lvNl1yQ2L-fz2G-WkSB8J4LYXfM&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=qVdt3vYyCRneae2ZsM3gTQ&_nc_ss=7030f&oh=00_AQXG05Zxvy047_fJJCm9JbrIK5InalA7rIokCNgsuTerZA&oe=6B16E5F4",
+          "label": ""
+        }
+      ],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "drafts/images/2026-12-03-3-downtown-vancouver-as-an-airborne-lidar.jpg",
+      "image_note": "square crop, from 1080px of source width"
+    },
+    "score": 7.0,
+    "why": "Lidar surface model of downtown Vancouver rendered as relief; striking geo visual, editor favours this source.",
+    "draft": {
+      "worth_posting": true,
+      "skip_reason": "",
+      "what_it_shows": "A relief rendering of the 1 m surface model of the downtown Vancouver peninsula, from the 2016 Lower Mainland airborne lidar survey, with a lamp swept across it to light the surface. The source is a Facebook video, so the square is a still crop. No sensor, colour scale or processing details are given.",
+      "uncertainties": [
+        "No image credit on the page. The credit 'Milan Janosov Science' is inferred from the page URL, so confirm who made the render.",
+        "Image licence not stated and the reuse policy is link_only: check permission before using the frame.",
+        "Source is a video and the lamp sweep is animated, so a single square frame will not show it.",
+        "The page does not say who ran the 2016 Lower Mainland survey, which sensor was used, or the point density.",
+        "The source does not state whether the surface model includes buildings and vegetation. Check the frame before saying so.",
+        "I could not see the frame, so the alt text is generic. Adjust it to what the square actually shows."
+      ],
+      "image_credit": "Image: Milan Janosov Science",
+      "facebook": "Downtown Vancouver, as an airborne lidar survey measured it.\n\nThis is the 1 m surface model of the downtown peninsula from the 2016 Lower Mainland lidar survey, rendered as a relief with a lamp swept across it. The moving light is a rendering choice, so the shapes you see come from the surface model itself. The page gives no sensor or processing details.\n\nWatch the full video: https://www.facebook.com/milanjanosovscience/videos/downtown-vancouver-as-an-airborne-lidar-survey-measured-it-this-is-the-1-m-surfa/1891108752023925/\n\nImage: Milan Janosov Science\n\n#Geoawesome #Lidar #Vancouver #Geodata #Relief",
+      "instagram": "A 1 m surface model turns Vancouver's downtown peninsula into sculpted relief.\n\nIt comes from the 2016 Lower Mainland airborne lidar survey. A lamp is swept across the surface, so light and shadow pick out the form of the terrain. The lighting is a rendering effect, and the data underneath is the 1 m model.\n\nSee the full video, link in bio.\n\nImage: Milan Janosov Science\n\n#Geoawesome #Lidar #Vancouver #Hillshade #Terrain",
+      "x": "Downtown Vancouver as a 1 m lidar surface model, from the 2016 Lower Mainland survey, lit by a swept lamp.\nhttps://www.facebook.com/milanjanosovscience/videos/downtown-vancouver-as-an-airborne-lidar-survey-measured-it-this-is-the-1-m-surfa/1891108752023925/\nImage: Milan Janosov Science\n#Geoawesome #Lidar #Vancouver #Geodata",
+      "alt_text": "Shaded relief rendering of a 1 m lidar surface model of the downtown Vancouver peninsula."
+    },
+    "problems": {},
+    "image_url": "https://raw.githubusercontent.com/walczakagh/geoawesome-social-agent/main/drafts/images/2026-12-03-3-downtown-vancouver-as-an-airborne-lidar.jpg"
+  },
+  {
+    "item": {
+      "id": "https://wfca.com/fire-map/detection/178b29148a484541",
+      "source_id": "google_alerts_6",
+      "source_name": "Google Alerts #6",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Tracking fires in Wallowa, Oregon | WFCA Fire Map - Western Fire Chiefs Association",
+      "link": "https://wfca.com/fire-map/detection/178b29148a484541",
+      "published": "2026-12-03T00:18:30+00:00",
+      "summary": "Forty CreekStarted Nov 30 · Updated 2d ago. 3000 ft. MapLibre | © OpenStreetMap contributors · Protomaps. MenuOpen the menu and map settings. Fires ...",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "Tracking satellite fire detections in Wallowa, Oregon observed by VIIRS_NOAA21 covering 795.4 acres from 17 merged observations. View on WFCA's real-time fire map.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 7.0,
+    "why": "Live wildfire tracker map for Oregon; disaster topic with an interactive map.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image was found on the page (link_only source), so there is no visual to post, and the text is a one-line detection summary with no date or map view.",
+      "what_it_shows": "A WFCA real-time fire map detection page for Wallowa, Oregon. VIIRS_NOAA21 satellite fire detections, 17 merged observations covering 795.4 acres. The page text gives no observation date and no explanation of what the map colours mean.",
+      "uncertainties": [
+        "No image on the page, so there is nothing to crop into a square",
+        "Observation date of the detections is not stated (the page was published 2026-12-03 per the alert, but this is not the detection date)",
+        "Image licence and credit not stated; reuse policy is link_only",
+        "Unclear whether the 795.4 acres is a burned area or the footprint of merged detections",
+        "Map colours and legend not described"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://www.jpl.nasa.gov/news/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline",
+      "source_id": "nasa_jpl",
+      "source_name": "NASA JPL",
+      "source_type": "eo_imagery",
+      "licence": "reuse",
+      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+      "link": "https://www.jpl.nasa.gov/news/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline",
+      "published": "2026-12-02T17:30:00+00:00",
+      "summary": "The U.S.-French SWOT satellite captured higher-than-usual waters spreading across the Pacific Ocean over the past seven months.",
+      "image_url": "https://d2pn8kiwq2w21t.cloudfront.net/images/SWOT-thumbnail.max-800x450.jpg",
+      "credit_hint": "NASA/JPL-Caltech",
+      "source_tag": "@NASAJPL",
+      "page_text": "Based on data from the Surface Water and Ocean Topography (SWOT) satellite, this animation shows how El Niño-induced Kelvin waves have spread across the Pacific Ocean and up the west coasts of Central and North America in the past seven months.\nThe U.S.-French SWOT satellite captured higher-than-usual waters spreading across the Pacific Ocean over the past seven months.\nEl Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in a new NASA visualization based on data from the SWOT (Surface Water and Ocean Topography) satellite, a joint mission between NASA and the French space agency CNES (Centre National d’Études Spatiales).\n“Seeing Kelvin waves sharply with SWOT fills the gaps between sparse gauges, so every coastal city can better prepare for flooding,” said Nadya Vinogradova Shiffer, SWOT program scientist at NASA Headquarters in Washington.\nThe visualization shows the evolution of several Kelvin waves between April and November starting in the eastern Pacific Ocean. As a Kelvin wave begins along the equator, it spreads east until reaching South America. From Ecuador, these pulses of higher sea level, which appear in red, diverge north and south. The Kelvin wave climbing north hugs Central America and Mexico before finally arriving in Southern California at the end of September. A separate Kelvin wave, which isn’t as visible in the visualization, heads south down the western coast of South America.\nUnlike the breaking waves seen at the beach, Kelvin waves are massive internal ocean pulses that can span up to 1,000 miles long and about 30 miles wide (1,609 kilometer long, 48 kilometers wide), spreading from the heart of El Niño in the tropics. Like underwater freeways, they transfer heat from west to east across the Pacific, kickstarting the weather phenomenon.\nBy June, high sea levels in the Pacific had spread from Ecuador through the Central American coast and into the Sea of Cortez, between Baja California and mainland Mexico. By September, they had crept around the tip of Baja and up toward California’s coastline.\n“Imagine pouring syrup on the plate next to your waffle. The syrup runs along the edge, hugging the waffle,” said Josh Willis, senior research scientist at NASA’s Jet Propulsion Laboratory in Southern California. “That’s what Kelvin waves do. They hug the coast and raise sea level as they propagate both northward and southward from the equatorial region.”\nWhile the sea surface height induced by El Niño is expected to subside around the end of the year, the threat of flooding will remain. Sea levels will stay high through the Pacific storm season, and the coast will continue to face big waves and high tides.\n“In the 30-plus years that NASA has collected precise sea level measurements, this is the biggest El Niño we’ve seen,” said Willis. “It is now bigger, by every measure, than the 1997 El Niño. And that one was a real whopper.”\nFrom Mars to the Milky Way — never miss a discovery! Delivered straight to your inbox.\nThe SWOT mission was jointly developed by NASA and CNES, with contributions from the Canadian Space Agency (CSA) and the UK Space Agency. NASA’s Jet Propulsion Laboratory, managed for the agency by Caltech in Pasadena, California, leads the project’s U.S. component. For the flight system payload, NASA provided the KaRIn instrument, a GPS science receiver, a laser retroreflector, a two-beam microwave radiometer, and NASA instrument operations. CNES provided the Doppler Orbitography and Radioposition Integrated by Satellite (DORIS) system, dual frequency Poseidon altimeter (developed by Thales Alenia Space), KaRIn radio-frequency subsystem (together with Thales Alenia Space and with support from the UK Space Agency), the satellite platform, and ground operations. CSA provided the KaRIn high-power transmitter assembly. NASA provided the launch vehicle and the agency’s Launch Services Program, based at Kennedy Space Center, managed the associated launch services.\nJet Propulsion Laboratory, Pasadena, Calif.\nandrew.wang@jpl.nasa.gov / andrew.c.good@jpl.nasa.gov",
+      "image_credit": "NASA’s Scientific Visualization Studio",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/SWOT-thumbnail.jpg",
+          "label": ""
+        }
+      ],
+      "alt_images": [
+        {
+          "url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/SWOT-thumbnail.jpg",
+          "label": ""
+        },
+        {
+          "url": "https://d2pn8kiwq2w21t.cloudfront.net/images/PIA24105.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
+          "label": ""
+        },
+        {
+          "url": "https://d2pn8kiwq2w21t.cloudfront.net/images/NISAR-Kamchatka-st.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
+          "label": ""
+        },
+        {
+          "url": "https://d2pn8kiwq2w21t.cloudfront.net/images/1-Earth_illustrati.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
+          "label": ""
+        },
+        {
+          "url": "https://d2pn8kiwq2w21t.cloudfront.net/images/1-PREVIOUSLY_PUBLI.2e16d0ba.fill-512x288-c70.format-jpeg.jpg",
+          "label": ""
+        }
+      ],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "drafts/images/2026-12-03-5-nasa-data-captures-el-ni-o-s-kelvin-wave.jpg",
+      "image_note": "square crop, from 1400px of source width"
+    },
+    "score": 7.0,
+    "why": "SWOT ocean-height imagery of El Niño waves off California; climate topic with satellite visual.",
+    "draft": {
+      "worth_posting": true,
+      "skip_reason": "",
+      "what_it_shows": "A NASA Scientific Visualization Studio animation (square crop of a frame) built from SWOT satellite data. It shows El Niño-driven Kelvin waves between April and November, spreading from the equatorial eastern Pacific and up the coasts of Central and North America. Red marks higher sea level. One wave reached Southern California at the end of September, and in November a Kelvin wave lifted waters there by 30 to 40 cm.",
+      "uncertainties": [
+        "Which date or frame of the animation the square shows is not stated, so the post does not name one",
+        "No colour scale or sea-level anomaly values are given beyond 'red = higher sea level'",
+        "Image licence is not stated on the page (reuse policy says reuse), so check before posting",
+        "The page says the wave arrived in Southern California at the end of September and also describes the 30 to 40 cm lift in November. The posts keep both facts separate",
+        "The resolution of the SWOT data used in the visualisation is not given"
+      ],
+      "image_credit": "NASA’s Scientific Visualization Studio",
+      "facebook": "A slow pulse of high sea level lifted waters off Southern California by 30 to 40 centimetres in November.\n\nSWOT satellite data shows El Niño Kelvin waves moving from the equatorial Pacific up the American coast between April and November, with higher sea level in red. They hug the coast and round Baja on the way to California, and can run up to 1,609 km long but only about 48 km wide.\n\nRead the full story: https://www.jpl.nasa.gov/news/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline\n\nImage: NASA’s Scientific Visualization Studio\n\n#SWOT #Pacific #Altimetry #Oceanography #Geoawesome",
+      "instagram": "Red marks water sitting higher than usual as El Niño Kelvin waves crawl along the Pacific coast of the Americas.\n\nThis NASA visualisation is built from SWOT satellite data and covers April to November. From Ecuador the pulse runs north along Central America and Mexico, around Baja, and reaches Southern California at the end of September. NASA's Josh Willis compares it to syrup running along the edge of a waffle.\n\nWatch the animation in full, link in bio.\n\nImage: NASA’s Scientific Visualization Studio\n\n#SWOT #Kelvin #Oceans #Satellite #Geoawesome",
+      "x": "SWOT data shows El Niño Kelvin waves climbing the Pacific coast, red for higher sea level. One reached Southern California by the end of September.\nhttps://www.jpl.nasa.gov/news/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline\nImage: NASA’s Scientific Visualization Studio\n#SWOT #Pacific #Geoawesome",
+      "alt_text": "Visualisation of the eastern Pacific Ocean with red areas of higher sea level along the coasts of Central and North America, based on SWOT satellite data."
+    },
+    "problems": {},
+    "image_url": "https://raw.githubusercontent.com/walczakagh/geoawesome-social-agent/main/drafts/images/2026-12-03-5-nasa-data-captures-el-ni-o-s-kelvin-wave.jpg"
+  },
+  {
+    "item": {
+      "id": "tag:blogger.com,1999:blog-12158290.post-7361204711256087160",
+      "source_id": "maps_mania",
+      "source_name": "Maps Mania",
+      "source_type": "maps",
+      "licence": "link_only",
+      "title": "The World as a Civilization Game Map",
+      "link": "http://googlemapsmania.blogspot.com/2026/12/the-world-as-civilization-game-map.html",
+      "published": "2026-12-02T09:22:01+00:00",
+      "summary": "Recently, there has been a huge trend for creating city maps in the style of SimCity (check out Isometric NYC ). So I guess it was only a matter of time before developers started creating maps inspired by other video game franchises. Enter USA Civ, which reimagines the real United States as a giant Civilization-style strategy hex map. USA Civ is an interactive map of the United States in the style of a Civilization map. Instead of inventing a fictional world, however, it uses real-world geographical and statistical data to populate its hexagonal landscape. The map divides the lower 48 states into a grid of 117 × 90 hexagons, each measuring 50 km from corner to corner. Cities, counties, terrain, infrastructure and natural resources are all represented using publicly available data. Cities have their own populations, economic specialisations and industries, while the landscape includes everything from power plants and mines to airports, railways and national parks. There are also 19 different map lenses for exploring geographical variations in everything from income and education to poverty, broadband access and natural disasters. Clicking on a city opens a detailed breakdown of its ",
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvv_94SmY9GS-02nWbmCZwajv55BbpjbpJMQwv4EYyuzbGY8kx2T1pV2lARO_BiGXsWaPsTqaQoN9ihfHQBngJNGu0U6PZ4S9RSUY6UI5JPnSSsotyk5jevkos3c4T_VRuu9OtWv6Mt_AfrcVNpiK6XDhBCHb_H_v2dEcVu4u_Vb34abDXoATbPQ/s1600/karpathy.ai_usaciv_.png",
+      "credit_hint": "via Maps Mania",
+      "source_tag": "",
+      "page_text": "Recently, there has been a huge trend for creating city maps in the style of SimCity (check out Isometric NYC ). So I guess it was only a matter of time before developers started creating maps inspired by other video game franchises. Enter USA Civ, which reimagines the real United States as a giant Civilization-style strategy hex map.\nUSA Civ is an interactive map of the United States in the style of a Civilization map. Instead of inventing a fictional world, however, it uses real-world geographical and statistical data to populate its hexagonal landscape.\nThe map divides the lower 48 states into a grid of 117 × 90 hexagons, each measuring 50 km from corner to corner. Cities, counties, terrain, infrastructure and natural resources are all represented using publicly available data. Cities have their own populations, economic specialisations and industries, while the landscape includes everything from power plants and mines to airports, railways and national parks.\nThere are also 19 different map lenses for exploring geographical variations in everything from income and education to poverty, broadband access and natural disasters. Clicking on a city opens a detailed breakdown of its population, workforce and economic characteristics.\nUSA Civ was created by Andrej Karpathy using Claude Code, which he tasked with downloading and processing dozens of public datasets and building the interactive map.\nThe project attracted some criticism when it appeared on Hacker News . Commenters quickly spotted geographical inaccuracies, including misplaced universities, incorrectly assigned counties and missing geographical features. Others complained about sluggish performance, poor optimisation and the apparent lack of human checking. Some also questioned the value of presenting an AI-generated project as a finished product without properly checking its results.\nHowever, the idea also clearly struck a chord with some people. Within days of USA Civ appearing, a Canadian version, Canada Hex , had been created by Rez Moss, adapting the same Civilization-inspired approach to Canadian geography.\nAnd now there is EarthCiv , which takes the concept considerably further. It brings together more than 60 maps covering over 50 countries and territories, many created by people inspired by the original USA Civ. It also provides a global map from which you can explore these different national projects.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvv_94SmY9GS-02nWbmCZwajv55BbpjbpJMQwv4EYyuzbGY8kx2T1pV2lARO_BiGXsWaPsTqaQoN9ihfHQBngJNGu0U6PZ4S9RSUY6UI5JPnSSsotyk5jevkos3c4T_VRuu9OtWv6Mt_AfrcVNpiK6XDhBCHb_H_v2dEcVu4u_Vb34abDXoATbPQ/s1600/karpathy.ai_usaciv_.png",
+          "label": ""
+        }
+      ],
+      "alt_images": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvv_94SmY9GS-02nWbmCZwajv55BbpjbpJMQwv4EYyuzbGY8kx2T1pV2lARO_BiGXsWaPsTqaQoN9ihfHQBngJNGu0U6PZ4S9RSUY6UI5JPnSSsotyk5jevkos3c4T_VRuu9OtWv6Mt_AfrcVNpiK6XDhBCHb_H_v2dEcVu4u_Vb34abDXoATbPQ/w1200-h630-p-k-no-nu/karpathy.ai_usaciv_.png",
+          "label": ""
+        },
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMofOnJSGWGCYi7SJDgm6B1TjTv004rBA6iGHcWSpzF3Wc84nwwBE5aawjIHq7yrVu-pfkpvIHDzzJ5-mLVeF6MVSFWrzLjDPslikO_tcN7IPBlO_4a97VWwAtXhHGc-n2jCV9/s400/earth.jpg",
+          "label": ""
+        }
+      ],
+      "origin_url": "https://karpathy.ai/usaciv/",
+      "fetch_page": true,
+      "square_path": "drafts/images/2026-12-03-6-the-world-as-a-civilization-game-map.jpg",
+      "image_note": "square crop, from 965px of source width"
+    },
+    "score": 7.0,
+    "why": "Interactive Civilization-style hex map of the US; playful, clever cartography people will open.",
+    "draft": {
+      "worth_posting": true,
+      "skip_reason": "",
+      "what_it_shows": "USA Civ is an interactive map that redraws the lower 48 states as a Civilization-style strategy game map. It uses a 117 × 90 grid of hexagons, each 50 km corner to corner, populated from public datasets on cities, counties, terrain, infrastructure and resources. It has 19 map lenses (income, education, poverty, broadband, natural disasters and more), and clicking a city opens a population, workforce and economy breakdown.",
+      "uncertainties": [
+        "The source does not say which map the square crop shows (USA Civ is assumed, since it is the featured map). Check the image before posting, and if it is EarthCiv or another national version, change the text and alt text.",
+        "No image credit on the page; credit is built from the map's site (karpathy.ai) plus Maps Mania. The licence is not stated and the reuse policy is link_only, so keep the link prominent.",
+        "The datasets behind the map are not named beyond 'publicly available data'.",
+        "Accuracy is disputed: Hacker News commenters reported misplaced universities, wrong county assignments and missing features. The captions hedge this, and the source gives no way to verify it.",
+        "The source gives no date for the data or for USA Civ's release.",
+        "The blog's link to EarthCiv is not given in the page text, so the posts do not link to it."
+      ],
+      "image_credit": "Map: karpathy.ai via Maps Mania",
+      "facebook": "A 117 × 90 grid of hexagons, each 50 km corner to corner, turns the lower 48 states into a Civilization-style strategy map.\n\nUSA Civ fills the hexes with public data on cities, terrain, power plants, mines, railways and national parks, plus 19 lenses from income to natural disasters. Andrej Karpathy built it with Claude Code. Hacker News commenters spotted misplaced universities and wrongly assigned counties, so check before relying on it.\n\nRead the full story: http://googlemapsmania.blogspot.com/2026/12/the-world-as-civilization-game-map.html\n\nMap: karpathy.ai via Maps Mania\n\n#Geoawesome #Maps #Cartography #Hexmap #Geodata",
+      "instagram": "Real counties, power plants and national parks, redrawn as a Civilization game board.\n\nUSA Civ covers the lower 48 states in 50 km hexagons. Switch between 19 lenses, from broadband access to poverty, or click a city to see its population and workforce. It was built by Andrej Karpathy with Claude Code, and Hacker News commenters flagged geographical errors, so it is best enjoyed as a concept.\n\nSee how the idea spread to Canada and beyond, link in bio.\n\nMap: karpathy.ai via Maps Mania\n\n#Geoawesome #Cartography #Maps #Civilization #Webmap",
+      "x": "USA Civ redraws the lower 48 as a Civilization hex map, 50 km per cell, with 19 data lenses.\nhttp://googlemapsmania.blogspot.com/2026/12/the-world-as-civilization-game-map.html\nMap: karpathy.ai via Maps Mania\n#Geoawesome #Maps #Cartography",
+      "alt_text": "A Civilization-style strategy game map of the United States made of coloured hexagonal tiles."
+    },
+    "problems": {},
+    "image_url": "https://raw.githubusercontent.com/walczakagh/geoawesome-social-agent/main/drafts/images/2026-12-03-6-the-world-as-a-civilization-game-map.jpg"
+  },
+  {
+    "item": {
+      "id": "https://wfca.com/fire-map/oklahoma/fall?name=FALL",
+      "source_id": "google_alerts_2",
+      "source_name": "Google Alerts #2",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Tracking the Fall Fire in Oklahoma | WFCA Fire Map",
+      "link": "https://wfca.com/fire-map/oklahoma/fall?name=FALL",
+      "published": "2026-12-03T03:41:50+00:00",
+      "summary": "FlambeauStarted Nov 20 · Updated 2d ago. 5 mi. MapLibre | © OpenStreetMap contributors · Protomaps. This incident was last updated on December 2 ...",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "The Fall fire in Creek, Oklahoma is currently 4 acres and 100% contained.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 6.0,
+    "why": "Live wildfire map of an Oklahoma incident; disaster topic, though no image was carried.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image was found on the page, and the only content is a one-line status for a 4-acre fire that is 100% contained, with no visual, sensor, date or map detail to describe.",
+      "what_it_shows": "The page is a WFCA fire map entry for the Fall fire in Creek, Oklahoma, which it lists as 4 acres and 100% contained. No image, data source, date or map legend is available.",
+      "uncertainties": [
+        "No image found on the page, so there is nothing to post as a square",
+        "No image credit or licence stated, and the reuse policy is link_only",
+        "No sensor, data source, fire date or map symbology given",
+        "Fire is very small (4 acres) and fully contained, so there is little to make it a striking story"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://wfca.com/fire-map/detection/17ada52e75a543a9",
+      "source_id": "google_alerts_2",
+      "source_name": "Google Alerts #2",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Tracking fires in Lane, Oregon | WFCA Fire Map - Western Fire Chiefs Association",
+      "link": "https://wfca.com/fire-map/detection/17ada52e75a543a9",
+      "published": "2026-12-03T01:23:43+00:00",
+      "summary": "Lg18 64493 acStarted Sep 12 · Updated 7h ago. 3000 ft. MapLibre . MenuOpen the menu and map settings. FiresBrowse active fires on the map. WFCA ...",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "Tracking satellite fire detections in Lane, Oregon observed by VIIRS_NOAA20 covering 275.1 acres from 6 merged observations. View on WFCA's real-time fire map.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 6.0,
+    "why": "Active Oregon fire map, 64,493 acres; strong disaster topic, but summary is thin.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image was found on the page, the source is link-only, and the only content is a one-line auto-generated description of a fire detection cluster, so there is no striking visual to repost.",
+      "what_it_shows": "A WFCA real-time fire map page for Lane, Oregon. It lists satellite fire detections observed by VIIRS_NOAA20, covering 275.1 acres from 6 merged observations. No image, date or colour legend is given.",
+      "uncertainties": [
+        "No image found on the page, so no square can be made",
+        "Source is link-only, so reuse of the visual is not permitted",
+        "No observation date or time given (the page lists only a publication timestamp)",
+        "No image credit or licence stated",
+        "Colour legend and map content unknown",
+        "Not stated whether the detections are a wildfire, a prescribed burn or agricultural burning"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  }
+]
