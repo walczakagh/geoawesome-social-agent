@@ -1,0 +1,436 @@
+[
+  {
+    "item": {
+      "id": "https://wfca.com/fire-map/detection/352fcc5d31b141be",
+      "source_id": "google_alerts_2",
+      "source_name": "Google Alerts #2",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Tracking fires in Lowndes, Mississippi | WFCA Fire Map - Western Fire Chiefs Association",
+      "link": "https://wfca.com/fire-map/detection/352fcc5d31b141be",
+      "published": "2026-12-04T22:21:45+00:00",
+      "summary": "Nevada 3701 acStarted Dec 2 · Updated 1d ago. 3000 ft. MapLibre | © OpenStreetMap contributors · Protomaps. MenuOpen the menu and map settings. Fires ...",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "Tracking satellite fire detections in Lowndes, Mississippi observed by VIIRS_NOAA21 covering 70.9 acres from 2 merged observations. View on WFCA's real-time fire map.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 7.0,
+    "why": "Live wildfire map tracker with a fire perimeter and basemap; disaster topic, interactive.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image was found on the page, and it is a routine automated fire-detection listing (70.9 acres, 2 merged VIIRS observations) with nothing striking to show.",
+      "what_it_shows": "A WFCA real-time fire map page for a satellite fire detection in Lowndes, Mississippi. VIIRS_NOAA21 observed it, covering 70.9 acres from 2 merged observations. No visual, date of observation or colour legend is given.",
+      "uncertainties": [
+        "No image on the page, so there is nothing to make a square from",
+        "Observation date and time not stated (only the page publication date)",
+        "Cause and status of the fire not stated",
+        "Image credit and licence not stated; source is link_only",
+        "Colour meaning of the map not given"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://lufkindailynews.com/news_reuters/top_news/a-satellite-image-shows-the-ship-movement-at-the-strait-of-hormuz/image_940fb451-1170-5011-be11-12384b27af5c.html",
+      "source_id": "google_alerts_3",
+      "source_name": "Google Alerts #3",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "A satellite image shows the ship movement at the Strait of Hormuz - The Lufkin Daily News",
+      "link": "https://lufkindailynews.com/news_reuters/top_news/a-satellite-image-shows-the-ship-movement-at-the-strait-of-hormuz/image_940fb451-1170-5011-be11-12384b27af5c.html",
+      "published": "2026-12-05T00:27:21+00:00",
+      "summary": "A satellite image shows the ship movement at the Strait of Hormuz on April 2, 2026, in Space. EUROPEAN UNION/COPERNICUS SENTINEL-2 /Handout via ...",
+      "image_url": "https://bloximages.chicago2.vip.townnews.com/lufkindailynews.com/content/tncms/assets/v3/editorial/9/40/940fb451-1170-5011-be11-12384b27af5c/6b135929d1068.image.jpg?crop=1935%2C1016%2C52%2C0&resize=1200%2C630&order=crop%2Cresize",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "A satellite image shows the ship movement at the Strait of Hormuz on April 2, 2026, in Space. EUROPEAN UNION/COPERNICUS SENTINEL-2/Handout via REUTERS\nSorry, there are no recent results for popular images.\nSorry, there are no recent results for popular videos.\nSorry, there are no recent results for popular commented articles.\nAccount processing issue - the email address may already exist\nMust be at least 8 characters, not contain repeating characters (e.g., 111), and not contain sequential numbers (e.g., 123).\nGet a link to the latest e-Edition delivered to your inbox on our publication days. Sign up today!\nStart your morning with the top headlines each day. Sign up today!\nGet the latest breaking news from The Lufkin News newsroom. Sign up today!\nGet the latest local, college and national sports headlines delivered to your inbox every morning.\nGet the latest local and national police reports every day in your inbox.\nReceive the daily weather forecast and the weekly outlook in your inbox each morning.\nReceive the most recent obituaries every afternoon.\nReceive monthly updates on the latest issues of Charm East Texas magazine.\nSign up to receive emails about our exciting Deals, Contests, & Special Offers!\nYour account has been registered, and you are now logged in.\nInvalid password or account does not exist\nSubmitting this form below will send a message to your email with a link to change your password.\nAn email message containing instructions on how to reset your password has been sent to the email address listed on your account.\nMust be at least 8 characters, not contain repeating characters (e.g., 111), and not contain sequential numbers (e.g., 123).\nSecure transaction. Secure transaction. Cancel anytime.\nYour gift purchase was successful! Your purchase was successful, and you are now logged in.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://bloximages.chicago2.vip.townnews.com/lufkindailynews.com/content/tncms/assets/v3/editorial/9/40/940fb451-1170-5011-be11-12384b27af5c/6b135929d1068.image.jpg?crop=1935%2C1016%2C52%2C0&resize=1200%2C630&order=crop%2Cresize",
+          "label": ""
+        }
+      ],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "drafts/images/2026-12-05-2-a-satellite-image-shows-the-ship-movemen.jpg",
+      "image_note": "square crop, from 630px of source width (low resolution: upscaled, check sharpness)"
+    },
+    "score": 7.0,
+    "why": "Copernicus Sentinel-2 image of shipping at Hormuz; strong Earth-observation visual with credit.",
+    "draft": {
+      "worth_posting": true,
+      "skip_reason": "",
+      "what_it_shows": "A Copernicus Sentinel-2 satellite image of the Strait of Hormuz dated 2 April 2026, distributed by Reuters as a handout and captioned as showing ship movement. The page gives no vessel count, band combination, resolution or colour explanation.",
+      "uncertainties": [
+        "The image itself was not visible to the writer: check that it actually shows ships clearly before posting, since the caption is the only description.",
+        "Low resolution: the source is 630px wide and the square is upscaled, so check sharpness.",
+        "Image licence is not stated. It is a Reuters handout and the reuse policy is link_only, so confirm Reuters/Copernicus terms before reposting the picture.",
+        "The credit field said NOT FOUND, so the credit was taken from the page caption: EUROPEAN UNION/COPERNICUS SENTINEL-2/Handout via REUTERS.",
+        "The page is dated 2026-12-05 but the image is dated 2 April 2026: confirm the image date and that the picture is not being recycled out of context.",
+        "No ship count, colour key, band combination or resolution is given, so none appears in the captions.",
+        "The page is a syndicated Reuters image on a local newspaper site. The original Reuters or Copernicus source may be a better link."
+      ],
+      "image_credit": "EUROPEAN UNION/COPERNICUS SENTINEL-2/Handout via REUTERS",
+      "facebook": "Sentinel-2 recorded ship movement in the Strait of Hormuz on 2 April 2026.\n\nReuters distributed this Copernicus image as a handout, captioned as showing ship movement in the strait. The caption gives no vessel count or colour key, so treat it as a view of the area, not a traffic analysis.\n\nRead the source: https://lufkindailynews.com/news_reuters/top_news/a-satellite-image-shows-the-ship-movement-at-the-strait-of-hormuz/image_940fb451-1170-5011-be11-12384b27af5c.html\n\nImage: EUROPEAN UNION/COPERNICUS SENTINEL-2/Handout via REUTERS\n\n#Sentinel2 #Hormuz #Shipping #Copernicus #Geoawesome",
+      "instagram": "One Sentinel-2 frame from 2 April 2026, and the ship movement in the Strait of Hormuz is on show.\n\nThe caption describes the image as showing ship movement in the strait. No vessel count or colour key is given, and it is a handout distributed by Reuters. Optical imagery like this captures traffic at a single moment, not a track.\n\nSee the source, link in bio.\n\nImage: EUROPEAN UNION/COPERNICUS SENTINEL-2/Handout via REUTERS\n\n#Sentinel2 #Hormuz #Maritime #Geoawesome",
+      "x": "Sentinel-2 caught ship movement in the Strait of Hormuz on 2 April 2026. No vessel count given.\nhttps://lufkindailynews.com/news_reuters/top_news/a-satellite-image-shows-the-ship-movement-at-the-strait-of-hormuz/image_940fb451-1170-5011-be11-12384b27af5c.html\nImage: EU/Copernicus Sentinel-2 via Reuters\n#Sentinel2 #Hormuz #Geoawesome",
+      "alt_text": "Satellite image of the Strait of Hormuz taken by Sentinel-2 on 2 April 2026, captioned as showing ship movement."
+    },
+    "problems": {},
+    "image_url": "https://raw.githubusercontent.com/walczakagh/geoawesome-social-agent/main/drafts/images/2026-12-05-2-a-satellite-image-shows-the-ship-movemen.jpg"
+  },
+  {
+    "item": {
+      "id": "5309 at http://www.eumetsat.int",
+      "source_id": "eumetsat",
+      "source_name": "EUMETSAT",
+      "source_type": "eo_imagery",
+      "licence": "link_only",
+      "title": "Image of the week: Winter arrives in the Alps",
+      "link": "http://www.eumetsat.int/image-week-winter-arrives-alps",
+      "published": "2026-12-04T10:24:45+00:00",
+      "summary": "Image of the week: Winter arrives in the Alps Craig MacDonald Fri, 04/12/2026 - 11:24 Image of the week: Winter arrives in the Alps Watching our Earth from space This week’s image shows snow on the mountains of southern Europe at the start of meteorological winter, which began on 1 December. The view was captured on 3 December by one of the Copernicus Sentinel-3 satellites. Last Updated Published on In the image, snow can be seen over much of the Alpine arc from the Maritime Alps to Slovenia. Further south, a dusting of snow highlights the spine of the Apennines, and small amounts of snow are also visible on the Corsican peaks. Below the Alps, a band of fog and low cloud fills the Po Valley, which is common in this region in winter. In the Adriatic Sea, turquoise sediment plumes run south along the Italian coast from the Po Delta and the Gulf of Venice. The image was kindly submitted by EUMETView user, Antonio Vecoli. Imagery from Sentinel-3 The image was captured by one of the two Copernicus Sentinel-3 satellites (3A or 3B). The third satellite in the Sentinel-3 constellation - Sentinel-3C - was launched on 15 September and is already delivering images from its OLCI instrument. Th",
+      "image_url": "https://www-cdn.eumetsat.int/files/styles/16_9_large/public/2026-12/layer2.jpg?h=d1cb525d&itok=C_FVeuTX",
+      "credit_hint": "EUMETSAT",
+      "source_tag": "@eumetsat",
+      "page_text": "In the image, snow can be seen over much of the Alpine arc from the Maritime Alps to Slovenia. Further south, a dusting of snow highlights the spine of the Apennines, and small amounts of snow are also visible on the Corsican peaks.\nBelow the Alps, a band of fog and low cloud fills the Po Valley, which is common in this region in winter.\nIn the Adriatic Sea, turquoise sediment plumes run south along the Italian coast from the Po Delta and the Gulf of Venice.\nThe image was kindly submitted by EUMETView user, Antonio Vecoli.\nThe image was captured by one of the two Copernicus Sentinel-3 satellites (3A or 3B). The third satellite in the Sentinel-3 constellation - Sentinel-3C - was launched on 15 September and is already delivering images from its OLCI instrument.\nThe Sentinel-3 satellites observe the Earth’s oceans, as well as land, ice and atmosphere. The groundbreaking Sentinel-3 series began in 2016 and its data cover the entire planet and can reach users within three hours of collection.\nSentinel-3C will ensure these vital data streams continue well into the 2030s. Once commissioning is complete, Sentinel-3C will take over from Sentinel-3A, while some Sentinel-3A observation capabilities will remain in operations.\nThis image was captured by the OLCI instrument onboard one of the Sentinel-3 satellites on 3 December 2026.\nEUMETSAT operates the Sentinel-3 satellites, in cooperation with ESA, and delivers the marine and atmospheric data on behalf of the European Union.\nVisualise Sentinel-3 data with EUMETView or WEkEO\nAccess weather data from the EUMETSAT User Portal",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://www-cdn.eumetsat.int/files/styles/16_9_large/public/2026-12/layer2.jpg?h=d1cb525d&itok=C_FVeuTX",
+          "label": ""
+        }
+      ],
+      "alt_images": [
+        {
+          "url": "https://www-cdn.eumetsat.int/files/2026-12/layer2.jpg",
+          "label": ""
+        },
+        {
+          "url": "https://www-cdn.eumetsat.int/files/styles/3_4_large/public/2026-12/layer2.jpg?h=d1cb525d&itok=Q8T2sfyC",
+          "label": ""
+        }
+      ],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "drafts/images/2026-12-05-3-image-of-the-week-winter-arrives-in-the.jpg",
+      "image_note": "square crop, from 1080px of source width"
+    },
+    "score": 7.0,
+    "why": "Copernicus Sentinel-3 image of Alpine snow with clear agency credit; strong seasonal visual.",
+    "draft": {
+      "worth_posting": true,
+      "skip_reason": "",
+      "what_it_shows": "A Sentinel-3 OLCI image of the Alps and northern Italy from 3 December 2026. Snow covers much of the Alpine arc from the Maritime Alps to Slovenia, with a dusting on the Apennines and Corsican peaks. Fog and low cloud fill the Po Valley, and turquoise sediment plumes run south along the Italian coast from the Po Delta and the Gulf of Venice. The image was submitted by EUMETView user Antonio Vecoli.",
+      "uncertainties": [
+        "The page says 3A or 3B captured the image, not which one.",
+        "Band combination or colour rendering is not stated (the page only describes snow, fog and turquoise plumes).",
+        "Spatial resolution is not given.",
+        "Image credit was not found on the page, so the credit is EUMETSAT. The page says the image was submitted by EUMETView user Antonio Vecoli, who is named in the captions but not in the credit line.",
+        "Image licence is not stated and the reuse policy is link_only, so check permission before posting.",
+        "The 'Image of the week' page is dated 4 December 2026, and the image is from 3 December 2026."
+      ],
+      "image_credit": "Image: EUMETSAT",
+      "facebook": "Snow covers much of the Alpine arc from the Maritime Alps to Slovenia in this Sentinel-3 view from 3 December 2026.\n\nFog and low cloud fill the Po Valley below, while turquoise sediment plumes run south along the Italian coast from the Po Delta and the Gulf of Venice. A dusting of snow also marks the spine of the Apennines and the Corsican peaks. The OLCI image was submitted by EUMETView user Antonio Vecoli.\n\nRead the source: http://www.eumetsat.int/image-week-winter-arrives-alps\n\nImage: EUMETSAT\n\n#Geoawesome #Sentinel3 #Alps #Copernicus #Snow",
+      "instagram": "A band of fog sits in the Po Valley while the mountains above it turn white.\n\nThis Sentinel-3 OLCI image from 3 December 2026 shows snow from the Maritime Alps to Slovenia, with a lighter dusting on the Apennines and Corsican peaks. In the Adriatic, turquoise sediment plumes stream south from the Po Delta and the Gulf of Venice. Submitted by EUMETView user Antonio Vecoli.\n\nSee the full image of the week, link in bio.\n\nImage: EUMETSAT\n\n#Geoawesome #Sentinel3 #Alps #Fog #Satellite",
+      "x": "Fog fills the Po Valley, snow covers the Alps and turquoise plumes run south from the Po Delta. Sentinel-3 OLCI, 3 December 2026.\nhttp://www.eumetsat.int/image-week-winter-arrives-alps\nImage: EUMETSAT\n#Geoawesome #Sentinel3 #Alps #Copernicus",
+      "alt_text": "Satellite image of the Alps and northern Italy with snow across the mountain arc, fog filling the Po Valley and turquoise sediment plumes along the Adriatic coast."
+    },
+    "problems": {},
+    "image_url": "https://raw.githubusercontent.com/walczakagh/geoawesome-social-agent/main/drafts/images/2026-12-05-3-image-of-the-week-winter-arrives-in-the.jpg"
+  },
+  {
+    "item": {
+      "id": "https://wfca.com/fire-map/oregon/onion",
+      "source_id": "google_alerts_2",
+      "source_name": "Google Alerts #2",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Tracking the Onion Fire in Oregon | WFCA Fire Map",
+      "link": "https://wfca.com/fire-map/oregon/onion",
+      "published": "2026-12-04T16:56:13+00:00",
+      "summary": "Lg18 64493 acStarted Sep 12 · Updated 1d ago. 5 mi. MapLibre | © OpenStreetMap contributors · Protomaps. MenuOpen the menu and map settings. Fires ...",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "The Onion fire in Josephine, Oregon is currently 0 acres.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 6.0,
+    "why": "Live wildfire tracker map of a 64,000-acre Oregon fire; disaster topic, no image though.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image was found on the page, the only text is a one-line fire-size stub ('0 acres') with no map, date, data source or credit, and the reuse policy is link_only.",
+      "what_it_shows": "A WFCA fire map page for the Onion fire in Josephine, Oregon. The only information given is that the fire is currently 0 acres. No image, sensor, date or map legend is available.",
+      "uncertainties": [
+        "No image found on the page, so there is no visual to repost",
+        "No image credit or licence stated, and the source is link_only",
+        "The page gives no date, data source or perimeter information",
+        "The '0 acres' figure is unexplained and may be a placeholder or an out-of-date entry"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://wfca.com/fire-map/kentucky/magoffin_county_falcon",
+      "source_id": "google_alerts_2",
+      "source_name": "Google Alerts #2",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Tracking the Magoffin County Falcon Fire in Kentucky | WFCA Fire Map",
+      "link": "https://wfca.com/fire-map/kentucky/magoffin_county_falcon",
+      "published": "2026-12-04T17:40:02+00:00",
+      "summary": "Montgomery 1901 acStarted Dec 2 · Updated 1d ago. 100 mi. MapLibre | © OpenStreetMap contributors · Protomaps. magoffin_county_falcon incident no ...",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 6.0,
+    "why": "Interactive fire map of a 1,901-acre Kentucky fire; disaster map, no image.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image found on the page and the page text is too thin to explain a visual without guessing (interactive fire map with no usable picture, link_only reuse policy).",
+      "what_it_shows": "A WFCA interactive fire map page for the Magoffin County Falcon Fire in Kentucky. The snippet mentions 1901 acres, a start date of Dec 2 and a MapLibre/OpenStreetMap/Protomaps basemap, but no image was captured and the snippet gives no clear data source or colour legend.",
+      "uncertainties": [
+        "No image found on the page, so there is no square to post",
+        "Snippet says 'Montgomery 1901 ac', which does not match the Magoffin County name in the title; unclear whether Montgomery is a county, a label or an error",
+        "Acreage and start date (Dec 2) come only from a truncated snippet, with no year or data source given",
+        "No sensor, perimeter source or colour legend stated",
+        "Image credit not found and licence not stated; reuse policy is link_only"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://www.centraloregondaily.com/news/nation-world/five-die-in-blast-at-russian-nuclear-weapons-facility-what-to-know/article_6c1c380b-0f7f-5215-a6ad-04a83ebea51e.html",
+      "source_id": "google_alerts_3",
+      "source_name": "Google Alerts #3",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Five die in blast at Russian nuclear weapons facility: what to know - Central Oregon Daily",
+      "link": "https://www.centraloregondaily.com/news/nation-world/five-die-in-blast-at-russian-nuclear-weapons-facility-what-to-know/article_6c1c380b-0f7f-5215-a6ad-04a83ebea51e.html",
+      "published": "2026-12-04T22:49:45+00:00",
+      "summary": "A satellite image shows Sarov, a closed Soviet-era city, in Nizhny Novgorod region, Russia, on June 18, 2026. 2026 Planet Labs PBC, via REUTERS.",
+      "image_url": "https://bloximages.chicago2.vip.townnews.com/centraloregondaily.com/content/tncms/assets/v3/editorial/e/4b/e4b2aa6c-5169-5686-8281-156ee091e590/6b134086c8fee.image.jpg?crop=1715%2C900%2C0%2C154&resize=1200%2C630&order=crop%2Cresize",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "An explosion that killed five people at a nuclear weapons facility in Russia has been contained and does not appear to pose a risk to the general public or involve a radiation leak, the county's government and nuclear safety experts said on Dec. 4.\nThe blast occurred at the All-Russian Scientific Research Institute of Experimental Physics in the town of Sarov in Russia’s Nizhny Novgorod region. Five of the institute’s employees at the facility died as a result of the Dec. 3 explosion, according to Russia’s Ministry of Emergency Situations.\n“Information regarding other potential casualties is being clarified,” the ministry said in a statement. “According to laboratory monitoring data, radiation levels are within the normal range and consistent with natural environmental levels.”\nBlast linked to accidental detonation of gunpower\nThe institute wrote in a post on social media that an “abnormal situation” had occurred after an “accidental detonation of a gunpowder charge.” Firefighters responded to the scene and promptly extinguished the blaze, which impacted a nonnuclear part of the facility, according to the post.\nSarov has a population of just under 100,000, and the facility serves as Russia's main nuclear research and development site.\nA spokesperson for the International Atomic Energy Agency, the world's leading nuclear safety organization, told USA TODAY that the IAEA reached out to Moscow after news reports about the incident.\nRussian officials told the IAEA that the incident “pertains to industrial safety and is entirely unrelated to any external influence or impact,” the agency said in a statement. “The IAEA will continue to follow the situation and provide any further information that may become available.\nNo abnormal radiation levels detected after explosion\nFinland’s Radiation and Nuclear Safety Authority said on Dec. 4 that “there are no indications that radioactive substances have escaped from the research center.\"\n“No abnormal radiation levels have been detected in Finland,” the organization added. “Therefore, the radiation situation in Finland remains normal.”\nRussia’s full-scale invasion of Ukraine has prompted Kyiv to target Russian energy infrastructure, but authorities in Moscow said that the blast in Sarov was unrelated to the war.\nNeither the White House nor the State Department responded to requests for comment about the blast.\nEdwin Lyman, director of nuclear power safety at the Union of Concerned Scientists, said that the incident does not appear to pose any danger to the public because the explosion impacted a nonnuclear part of the facility, and no international monitoring groups have detected a release of radioactivity.\nIt appears that “the damage is really limited to the immediate blast area and the unfortunate workers who were affected,” he said.\nExplosion took place at Russia's premier nuclear facility\nThe institute, which was founded in 1947, served as the site for the development of the Soviet Union’s first atomic bomb, and has remained at the forefront of Russia’s nuclear weapons research efforts.\nLyman said that the center is “one of the premier, if not the premier, nuclear weapons development laboratories in Russia.”\n“It’s comparable to Los Alamos in the United States,” he added.\nThis article originally appeared on USA TODAY: Five die in blast at Russian nuclear weapons facility: what to know\nReporting by Francesca Chambers, USA TODAY / USA TODAY",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://bloximages.chicago2.vip.townnews.com/centraloregondaily.com/content/tncms/assets/v3/editorial/e/4b/e4b2aa6c-5169-5686-8281-156ee091e590/6b134086c8fee.image.jpg?crop=1715%2C900%2C0%2C154&resize=1200%2C630&order=crop%2Cresize",
+          "label": ""
+        }
+      ],
+      "alt_images": [
+        {
+          "url": "https://bloximages.chicago2.vip.townnews.com/centraloregondaily.com/content/tncms/assets/v3/editorial/8/9b/89bd2d6d-cb56-5bbd-bbae-9a0844a057cb/6b0f6631858b0.image.jpg?resize=200%2C113",
+          "label": ""
+        },
+        {
+          "url": "https://bloximages.chicago2.vip.townnews.com/centraloregondaily.com/content/tncms/assets/v3/editorial/7/ed/7ed9d1ab-540c-52b1-9f62-282dba073f8b/6b11729cddf1d.image.jpg?resize=200%2C113",
+          "label": ""
+        },
+        {
+          "url": "https://bloximages.chicago2.vip.townnews.com/centraloregondaily.com/content/tncms/assets/v3/editorial/6/5d/65dd14f9-f6db-5b67-b52f-9d212b84181a/6b10d0bb5955e.preview.png?resize=200%2C113",
+          "label": ""
+        },
+        {
+          "url": "https://bloximages.chicago2.vip.townnews.com/centraloregondaily.com/content/tncms/assets/v3/editorial/9/b5/9b503a01-a2b5-5046-9b8b-92ce4929a1d0/6b12e00aa3cbc.image.jpg?resize=200%2C113",
+          "label": ""
+        },
+        {
+          "url": "https://bloximages.chicago2.vip.townnews.com/centraloregondaily.com/content/tncms/assets/v3/editorial/8/b1/8b12b978-23e4-555a-af26-0bff427f5574/6b1229c55a734.image.jpg?resize=200%2C113",
+          "label": ""
+        }
+      ],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "square crop, from 630px of source width (low resolution: upscaled, check sharpness)"
+    },
+    "score": 6.0,
+    "why": "Planet Labs image of Sarov after a deadly blast; newsworthy, but the satellite view is secondary.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "News article about an explosion with no map, satellite image or geodata visual; the image credit is not found, the licence is unstated, the source is link-only and the crop is low resolution.",
+      "what_it_shows": "The source is a general news report (USA TODY syndicated via Central Oregon Daily) about a Dec. 3 explosion at the All-Russian Scientific Research Institute of Experimental Physics in Sarov. The page text describes no map, satellite imagery or Earth observation data, and the image itself is not described.",
+      "uncertainties": [
+        "No description of the image is given, so it cannot be explained without guessing",
+        "Image credit not found on the page and licence not stated",
+        "Source reuse policy is link_only",
+        "Image is a low-resolution 630px crop",
+        "No sensor, date or map content that would suit a Geoawesome post"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://lufkindailynews.com/news_reuters/national/a-satellite-image-shows-sarov-a-closed-soviet-era-city-in-nizhny-novgorod-region-russia/image_77677d11-24c8-5486-9d1c-dbad6780f35e.html",
+      "source_id": "google_alerts_3",
+      "source_name": "Google Alerts #3",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "A satellite image shows Sarov, a closed Soviet-era city, in Nizhny Novgorod region, Russia ...",
+      "link": "https://lufkindailynews.com/news_reuters/national/a-satellite-image-shows-sarov-a-closed-soviet-era-city-in-nizhny-novgorod-region-russia/image_77677d11-24c8-5486-9d1c-dbad6780f35e.html",
+      "published": "2026-12-04T22:42:33+00:00",
+      "summary": "A satellite image shows Sarov, a closed Soviet-era city, in Nizhny Novgorod region, Russia, on June 18, 2026.",
+      "image_url": "https://bloximages.chicago2.vip.townnews.com/lufkindailynews.com/content/tncms/assets/v3/editorial/7/76/77677d11-24c8-5486-9d1c-dbad6780f35e/6b13400b01918.image.jpg?crop=1056%2C554%2C0%2C69",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "A satellite image shows Sarov, a closed Soviet-era city, in Nizhny Novgorod region, Russia, on June 18, 2026.\nSorry, there are no recent results for popular images.\nSorry, there are no recent results for popular videos.\nSorry, there are no recent results for popular commented articles.\nAccount processing issue - the email address may already exist\nMust be at least 8 characters, not contain repeating characters (e.g., 111), and not contain sequential numbers (e.g., 123).\nGet a link to the latest e-Edition delivered to your inbox on our publication days. Sign up today!\nStart your morning with the top headlines each day. Sign up today!\nGet the latest breaking news from The Lufkin News newsroom. Sign up today!\nGet the latest local, college and national sports headlines delivered to your inbox every morning.\nGet the latest local and national police reports every day in your inbox.\nReceive the daily weather forecast and the weekly outlook in your inbox each morning.\nReceive the most recent obituaries every afternoon.\nReceive monthly updates on the latest issues of Charm East Texas magazine.\nSign up to receive emails about our exciting Deals, Contests, & Special Offers!\nYour account has been registered, and you are now logged in.\nInvalid password or account does not exist\nSubmitting this form below will send a message to your email with a link to change your password.\nAn email message containing instructions on how to reset your password has been sent to the email address listed on your account.\nMust be at least 8 characters, not contain repeating characters (e.g., 111), and not contain sequential numbers (e.g., 123).\nSecure transaction. Secure transaction. Cancel anytime.\nYour gift purchase was successful! Your purchase was successful, and you are now logged in.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://bloximages.chicago2.vip.townnews.com/lufkindailynews.com/content/tncms/assets/v3/editorial/7/76/77677d11-24c8-5486-9d1c-dbad6780f35e/6b13400b01918.image.jpg?crop=1056%2C554%2C0%2C69",
+          "label": ""
+        }
+      ],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "square crop, from 554px of source width (low resolution: upscaled, check sharpness)"
+    },
+    "score": 6.0,
+    "why": "Same Planet Labs Sarov satellite image; a clear aerial scene with credit.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image credit or provider is given (a Reuters wire image on a local news page, licence not stated), there is no sensor or context to say why it matters, and the 554px source is low resolution.",
+      "what_it_shows": "A satellite image of Sarov, a closed Soviet-era city in Nizhny Novgorod region, Russia, dated 18 June 2026 according to the caption. The page gives no sensor, provider, resolution or explanation of what the image is meant to show.",
+      "uncertainties": [
+        "Image credit not found on the page: the satellite provider and photographer or agency credit are unknown (the Reuters-style caption suggests a wire image, but this is not stated).",
+        "Licence not stated, and the reuse policy is link_only, so the image may not be republished.",
+        "No sensor, resolution, band combination or reason for the image is given.",
+        "The source image is only 554px wide, so a 1080 square would be upscaled and soft.",
+        "The page was published on 2026-12-04, but the caption dates the image 18 June 2026, so the context of the image is unclear.",
+        "The page text is almost entirely site boilerplate (sign-up and login messages), with no reporting about the image."
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://umaine.edu/mafes/2026/12/04/umaine-teams-new-eyes-in-the-sky-make-timber-harvesting-and-forest-conservation-easier-and-more-efficient/",
+      "source_id": "google_alerts_4",
+      "source_name": "Google Alerts #4",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "UMaine team's new eyes in the sky make timber harvesting and forest conservation easier ...",
+      "link": "https://umaine.edu/mafes/2026/12/04/umaine-teams-new-eyes-in-the-sky-make-timber-harvesting-and-forest-conservation-easier-and-more-efficient/",
+      "published": "2026-12-04T14:31:33+00:00",
+      "summary": "... aerial survey pilot and remote sensing specialist. This time ... point cloud and colored by elevation above mean sea level. Photo courtesy of ...",
+      "image_url": "https://umaine.edu/mafes/wp-content/uploads/sites/98/2026/12/HowlandForest_EddyFluxTower_LidarPC-2048x1278-1-e1796394915420.png",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "Flying thousands of feet above northern and eastern Maine, Dave Sandilands searched for illegally dumped trash.\nOn behalf of the New England Forestry Foundation, the University of Maine pilot was surveying both the 760,000-acre Pingree Easement in northern Maine, home to the state’s most productive peregrine falcon nesting area, and 335,000 acres in Washington County through the Downeast Lakes Forestry Partnership.\n“Every year, we’ll review publicly available imagery of land that the foundation manages and search for violations: dumping trash in gravel pits, camp lots expanding beyond boundaries, abandoned vehicles, waste,” said Sandilands, an aerial survey pilot and remote sensing specialist.\nThis time, Sandilands used a new sensor system equipped with light detection and ranging, or lidar, technology and a high resolution mapping camera to capture photos and collect data.\nHe spotted discarded appliances that might have looked like large, pale rocks in older photos. With higher-resolution photos and precise coordinates, foundation staff could arrange for the removal of the appliances faster.\n“With our older camera system, imagery wasn’t automatically geo-referenced. They were just photos, and it was a lengthy process to manually geo-reference photos,” Sandilands said. “With the new equipment, that’s done automatically. It’s a huge time savings. The quality of the imagery is also substantially better, and it’s a lot easier to operate in the airplane.”\nSpotting dumped trash more quickly is one of several benefits the new sensor system offers foresters and conservation groups that work with Sandilands and his colleagues at UMaine’s Barbara Wheatland Geospatial Analysis Laboratory.\nThese sensors help the team develop more detailed forest inventory maps. The lab has produced these maps since 2013 to help foresters determine where and when to harvest trees or thin young stands before they reach commercial size.\nTony Guay, a remote sensing specialist with the lab, said the maps can now offer “wall-to-wall” coverage of tree counts per unit of area, forest density and volume, aboveground biomass, stored carbon and other information.\nResearchers can also produce these maps faster by combining data from the lab’s new sensor system with satellite images, publicly available lidar and other images from forestry and conservation partners.\n“A recent project required high-quality lidar data, and we were very excited to hear about the new sensor the Wheatland Geospatial Laboratory acquired,” said Ian Prior, director of inventory and planning at Seven Islands Land Company, which manages more than 820,000 acres of forestland in Maine. “Engaging with the Wheatland Geospatial Lab helped us to quickly acquire and include this dataset into our project analysis. Having access to this technology through the Wheatland Geospatial Lab has contributed significantly to our understanding of this technology.\nThe new system makes the lab more competitive for grants to expand its research and gives students experience with cutting-edge technologies used in forestry, said Daniel Hayes, Barbara Wheatland Professor of Geospatial Analysis and Remote Sensing.\n“I don’t know of any other forestry school in the world where students will come to class and be able to work with data that their own university’s plane collected,” Hayes said, referring to UMaine’s Cessna 172 that Sandilands flies.\nThe university originally acquired the system for a project led by Seth Campbell, a UMaine associate professor in the School of Earth & Climate Sciences and Climate Change Institute, to examine snowpack and landscape stability across New England. For example, Sandilands has used it to repeatedly survey selected field sites for Campbell’s project to capture land instability and change along the coast of Maine.\n“There’s a lot of value in being able to look at landscapes repeatedly from your own plane and large domains. We can’t dictate where a satellite goes,” Campbell said. “It’s a really good tool for UMaine’s arsenal for large-scale precision surveying in rapidly changing environments.”\nContact: Marcus Wolf, 207.581.3721; marcus.wolf@maine.edu",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://umaine.edu/mafes/wp-content/uploads/sites/98/2026/12/HowlandForest_EddyFluxTower_LidarPC-2048x1278-1-e1796394915420.png",
+          "label": ""
+        }
+      ],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "square crop, from 1154px of source width"
+    },
+    "score": 6.0,
+    "why": "Lidar point cloud of forest colored by elevation; striking visual, though a research-news story.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "University news story about a new lidar and camera system, with no image description or credit in the source, a link_only reuse policy and no stated licence, so there is no known striking visual to repost.",
+      "what_it_shows": "The page is a University of Maine story about a new lidar and high-resolution mapping camera system flown on the university's Cessna 172 by the Barbara Wheatland Geospatial Analysis Laboratory. It is used to spot dumped trash on conserved land in Maine and to build forest inventory maps. The source does not say what the square image shows, so it cannot be described without guessing.",
+      "uncertainties": [
+        "The image content is unknown: it could be a photo of the plane, the sensor or a map, and the source does not say.",
+        "Image credit not found on the page and licence not stated.",
+        "Reuse policy is link_only, so the image should not be reposted without permission.",
+        "The sensor and camera models are not named, and no resolution or survey dates are given.",
+        "If a lidar-derived map or an aerial image of the dumped appliances is available from the lab, it would make a better post."
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  }
+]
