@@ -1,0 +1,383 @@
+[
+  {
+    "item": {
+      "id": "https://www.earth.com/earth-science/why-nebraska-looks-like-graph-paper-from-space/",
+      "source_id": "google_alerts_3",
+      "source_name": "Google Alerts #3",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Why Nebraska looks like graph paper from space - Earth.com",
+      "link": "https://www.earth.com/earth-science/why-nebraska-looks-like-graph-paper-from-space/",
+      "published": "2026-12-05T18:23:58+00:00",
+      "summary": "A Landsat image of southeastern Nebraska reveals how a centuries-old land survey still shapes the roads and farms around one of America's first ...",
+      "image_url": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/05123520/Nebraska.jpg",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "A Landsat image of southeastern Nebraska reveals how a centuries-old land survey still shapes the roads and farms around one of America’s first homesteads.\nToday’s Image of the Day shows straight roads dividing southeastern Nebraska into mile-wide squares that repeat across the farmland. A winding ribbon of trees breaks the pattern.\nThe straight lines and the bends tell two different stories about the same place.\nOne follows the movement of water. The other follows a system for dividing land that dates to the early years of the United States.\nLandsat 9 captured this view of the countryside around Beatrice, Nebraska, on October 5, 2026.\nJust west of town, Homestead National Historical Park preserves one of the earliest claims filed under the Homestead Act.\nThe surrounding roads and fields show how much of that era’s layout is still in use.\nStart with the longest straight lines in the image . Some run for miles across the countryside, meeting other roads at right angles.\nMany follow the edges of survey units known as sections, each roughly one mile on a side.\nThe system goes back to the Land Ordinance of 1785. Surveyors divided land into blocks called townships, generally six miles across, then split each township into 36 sections.\nA single section contained 640 acres. Divide that by four and you get 160 acres, the size of a standard claim under the Homestead Act of 1862.\nThe survey gave the federal government a consistent way to describe where a piece of land began and ended. As settlement spread, many roads followed section boundaries.\nFarmers could change what they grew or combine smaller fields, and the roads would still trace the old lines. From orbit, those lines are among the easiest features to pick out.\nDaniel Freeman filed his claim on January 1, 1863, the day the Homestead Act took effect. His land covered about 160 acres, but if you drew its outline, you would get a T.\nThat shape took in prairie, woodland and a creek. The acreage tells you how much land Freeman claimed. The outline tells you something about the kind of land his household would have to live on.\nThe family raised livestock and grew crops, and the property eventually included orchards with apples and peaches.\nClaimants generally had to live on the land for five years and make improvements before receiving title.\nThe system opened a route to landownership for many settlers, including people who had previously faced barriers to owning land.\nIt also advanced settlement on Indigenous homelands and contributed to the displacement of Native peoples.\nIn Nebraska, about 45 percent of the state’s land passed into private hands through homesteading, more than in any other state as a share of its area.\nLook again at the wooded ribbons in the image. They follow waterways that wind through the farmland, cutting across the straight lines of the survey.\nTheir curves make it easier to see how consistently the roads follow the grid, even where the terrain changes.\nThe park adds another piece of the story. Much of the Freeman family’s former farmland has been restored to tallgrass prairie. The surrounding agricultural land, meanwhile, is now planted mostly in corn and soybeans .\nWithin a few miles, the satellite takes in working farms, restored prairie and woodland following the water.\nThat mix also explains why the grid looks less uniform the longer you study it. A square on a survey map could contain open ground, a wooded stretch or a bend in a creek.\nOn the ground, those differences mattered to the people deciding where to plant, where to build and which land to claim.\nFrom a car, you might notice only that the next crossroads is a mile away.\nFrom orbit, you can see that the same spacing repeats across farms and beyond the edge of town.\nThe satellite makes it possible to take in a pattern that would be hard to piece together one intersection at a time.\nFreeman’s T-shaped claim is a reminder of how much the square miles leave out.\nA country road can still follow a line drawn by a surveyor generations ago. A few fields away, the trees follow every bend in a creek.\nImage Credit: NASA Earth Observatory/Michala Garrison\nLike what you read? Subscribe to our newsletter for engaging articles, exclusive content, and the latest updates.\nCheck us out on EarthSnap , a free app brought to you by Eric Ralls and Earth.com.",
+      "image_credit": "NASA Earth Observatory/Michala Garrison",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/05123520/Nebraska.jpg",
+          "label": ""
+        }
+      ],
+      "alt_images": [
+        {
+          "url": "https://www.earth.com/assets/_next/image/?url=%2Fimg%2F16x9%2F1920%2Fmedia-2026%2F2026%2F12%2F05123520%2FNebraska.jpg&w=1920&q=75",
+          "label": ""
+        },
+        {
+          "url": "https://www.earth.com/assets/_next/image/?url=https%3A%2F%2Fcff2.earth.com%2Fuploads%2F2024%2F02%2F16025353%2Fchrissy-sexton-734.jpg&w=96&q=75",
+          "label": ""
+        },
+        {
+          "url": "https://www.earth.com/shareInSocialMedia/star.svg",
+          "label": ""
+        },
+        {
+          "url": "https://www.earth.com/shareInSocialMedia/facebook.svg",
+          "label": ""
+        },
+        {
+          "url": "https://www.earth.com/shareInSocialMedia/linkedin.svg",
+          "label": ""
+        }
+      ],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "drafts/images/2026-12-06-2-why-nebraska-looks-like-graph-paper-from.jpg",
+      "image_note": "square crop, from 1080px of source width"
+    },
+    "score": 8.0,
+    "why": "Landsat view of Nebraska's grid survey roads; surprising pattern with a map hook.",
+    "draft": {
+      "worth_posting": true,
+      "skip_reason": "",
+      "what_it_shows": "A Landsat 9 image of the countryside around Beatrice, southeastern Nebraska, captured on 5 October 2026. Straight roads divide the farmland into mile-wide squares that follow the US public land survey sections, and a winding ribbon of trees follows a waterway across the grid. The source does not say what band combination or colours are used.",
+      "uncertainties": [
+        "Band combination and colour meaning are not stated (the wooded ribbon is described as trees, so probably natural colour, but unconfirmed)",
+        "Image licence is not stated on the page and the source is marked link_only: check NASA Earth Observatory reuse terms before posting the image",
+        "No resolution or instrument detail (e.g. OLI-2) is given, only 'Landsat 9'",
+        "The square crop may cut part of the original scene, so check that the wooded ribbon is still visible",
+        "The page text says 'many' roads follow section lines, not all"
+      ],
+      "image_credit": "Image: NASA Earth Observatory/Michala Garrison",
+      "facebook": "Roads cut southeastern Nebraska into mile-wide squares in this Landsat 9 view.\n\nIt shows the countryside around Beatrice on 5 October 2026. Many roads follow survey sections from the Land Ordinance of 1785: 36 per township, 640 acres each. Divide a section by four and you get the 160-acre Homestead Act claim. A wooded ribbon along a waterway cuts across the grid.\n\nRead the full story: https://www.earth.com/earth-science/why-nebraska-looks-like-graph-paper-from-space/\n\nImage: NASA Earth Observatory/Michala Garrison\n\n#Geoawesome #Landsat #Nebraska #Farmland #Cartography",
+      "instagram": "A land survey from 1785 still shapes the roads around Beatrice, Nebraska.\n\nLandsat 9, 5 October 2026: straight roads meet at right angles, each survey section about a mile across, while a winding ribbon of trees follows the water. The surrounding farmland is now planted mostly in corn and soybeans, and much of the former Freeman homestead nearby has been restored to tallgrass prairie.\n\nSee how the grid shaped the land, link in bio.\n\nImage: NASA Earth Observatory/Michala Garrison\n\n#Geoawesome #Landsat #Nebraska #Agriculture #Maps",
+      "x": "Nebraska's roads still trace a survey grid dating to 1785, seen here by Landsat 9. Trees follow the creeks across the mile squares.\nhttps://www.earth.com/earth-science/why-nebraska-looks-like-graph-paper-from-space/\nImage: NASA Earth Observatory/Michala Garrison\n#Geoawesome #Landsat #Nebraska",
+      "alt_text": "Satellite image of farmland in southeastern Nebraska divided into a grid of mile-wide squares by straight roads, with a winding band of trees cutting across the pattern."
+    },
+    "problems": {},
+    "image_url": "https://raw.githubusercontent.com/walczakagh/geoawesome-social-agent/main/drafts/images/2026-12-06-2-why-nebraska-looks-like-graph-paper-from.jpg"
+  },
+  {
+    "item": {
+      "id": "https://www.youtube.com/watch?v=n97053FBibk",
+      "source_id": "google_alerts_3",
+      "source_name": "Google Alerts #3",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Severe Thunderstorms Erupt Over Texas and Louisiana in December, Seen From Space by ...",
+      "link": "https://www.youtube.com/watch?v=n97053FBibk",
+      "published": "2026-12-06T03:00:21+00:00",
+      "summary": "Severe Thunderstorms Erupt Over Texas and Louisiana in December, Seen From Space by NOAA's GOES-19. @WeirdWildScienceHQ No likes 1 view 10 min ago.",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 7.0,
+    "why": "GOES-19 satellite view of severe Texas and Louisiana storms; disaster-weather imagery with a clear space angle.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image was found on the page, only a YouTube title from a third-party channel (1 view, no credit or licence), and nothing beyond the title can be said without guessing.",
+      "what_it_shows": "A YouTube video titled as showing severe thunderstorms over Texas and Louisiana in December, seen by NOAA's GOES-19. The page gives no date, band or product, no description of what the visual shows, and no image or credit.",
+      "uncertainties": [
+        "No image available and the source reuse policy is link_only",
+        "Uploader (@WeirdWildScienceHQ) is a third party, not NOAA; the claim that it is GOES-19 imagery is unverified",
+        "No date or time of the storms, no band or colour composite, no description of the footage",
+        "No image credit or licence stated",
+        "If worth posting, find the original NOAA/CIRA/NESDIS GOES-19 imagery instead"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://x.com/geoawesome_dgtl/status/2129283173343244537/photo/1",
+      "source_id": "google_alerts_3",
+      "source_name": "Google Alerts #3",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Geoawesome on X: \"Cloud wrapped Shivelyuch, but its 9 km wide caldera stayed clear for ...",
+      "link": "https://x.com/geoawesome_dgtl/status/2129283173343244537/photo/1",
+      "published": "2026-12-05T19:19:06+00:00",
+      "summary": "... Landsat 9 on 8 Nov 2026. The dark patch inside is a lava dome. https://t.co/pmpQ6Oe9rE Image: NASA Earth Observatory #Geoawesome # Landsat #Volcano.",
+      "image_url": "https://pbs.twimg.com/media/HYy7w0SXkAAVbzL?format=webp&name=large",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "See what’s happening and join the conversation",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://pbs.twimg.com/media/HYy7w0SXkAAVbzL?format=webp&name=large",
+          "label": ""
+        }
+      ],
+      "alt_images": [
+        {
+          "url": "https://pbs.twimg.com/profile_images/1516895890581110786/IeOMZhsG_normal.jpg",
+          "label": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYy7w0SXkAAVbzL?format=jpg&name=large",
+          "label": ""
+        }
+      ],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "square crop, from 960px of source width"
+    },
+    "score": 7.0,
+    "why": "Landsat 9 image of Shiveluch volcano caldera through clouds; NASA Earth Observatory credit.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "This is Geoawesome's own X post, not a third-party image. The page text is empty and the title is truncated, so there is no sensor, date or credit, and the reuse policy is link_only.",
+      "what_it_shows": "The truncated title suggests an image of Shivelyuch (a volcano) with cloud around it and its 9 km wide caldera left clear. The image itself, sensor, date and colour meaning are not stated in the source material.",
+      "uncertainties": [
+        "Page text is only a login prompt, so no caption detail is available",
+        "Title is cut off after 'stayed clear for ...'",
+        "Sensor, date and image credit are not given (credit NOT FOUND)",
+        "Reuse policy is link_only and the licence is not stated",
+        "This is Geoawesome's own post, so reposting it as a third-party image makes no sense; check the original post or its source image instead"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://clarityupsc.com/news/article/landsat-9-captures-shiveluch-volcano-through-a-break-in-the-clouds-4914",
+      "source_id": "google_alerts_3",
+      "source_name": "Google Alerts #3",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Landsat 9 captures Shiveluch volcano through a break in the clouds | Clarity UPSC",
+      "link": "https://clarityupsc.com/news/article/landsat-9-captures-shiveluch-volcano-through-a-break-in-the-clouds-4914",
+      "published": "2026-12-05T18:53:49+00:00",
+      "summary": "Why in news? NASA's Earth Observatory published an image of Shiveluch on Russia's Kamchatka Peninsula on 27 November. Landsat 9 had captured it on ...",
+      "image_url": "https://clarityofconcept.com/api/media/file/989445ba-e799-44bd-bfa1-0b9e04a9e60c",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "NASA’s Earth Observatory published an image of Shiveluch on Russia’s Kamchatka Peninsula on 27 November. Landsat 9 had captured it on 8 November using its Operational Land Imager 2 (OLI-2). Clouds covered much of the mountain, but the summit area and part of the caldera were visible. The image shows how an optical satellite can document volcanic terrain even when clouds obscure much of the surrounding area.\nShiveluch, also spelled Shivelyuch, is an active volcano in the Russian Far East. Its upper reaches include a caldera open to the south. A caldera is a large depression in volcanic terrain. It can form when the ground above a magma chamber collapses. A lava dome is a different feature. It forms when thick lava piles up near a vent. At Shiveluch, repeated growth and collapse of domes can change the summit area between observations.\nNASA and the United States Geological Survey (USGS) developed Landsat 9. OLI-2 measures reflected light in the visible and other wavelengths. It can distinguish features such as snow, bare rock and vegetation. The Thermal Infrared Sensor 2 (TIRS-2) measures infrared energy emitted from the surface. Those measurements can support estimates of surface temperature.\nLandsat 9 repeats its ground coverage every 16 days. Landsat 8 flies on a schedule offset by eight days. Together, the two satellites offer an observation opportunity about every eight days for the same area. Clear views still depend on the weather. In this case, the opening in the clouds exposed features the imager could record.\nA single clear image shows the volcano’s shape and surface features at the time of the pass. Comparing it with later images can show where those features change.\nLandsat 9 shows Shiveluch’s caldera rim and lava dome. Lauren Dauphin / NASA Earth Observatory, using USGS Landsat data · NASA media guidelines · Cropped and resized.\nThe most authentic and realistic guide and picture of UPSC preparation you can find on the internet. Read it fully to understand the complete reality and to make a proper start.\nBy those who have qualified the exam multiple times.\nAssess your readiness with 3 high-yield multiple-choice\n                questions on this article.\nMark your answers, submit, and see the key with explanations.\n                Answers count only toward anonymous totals — nothing is linked to you, and\n                it resets when you close this tab.\nOnly anonymous totals are kept — nothing is linked to you. This resets when the tab closes.\nWith reference to Landsat 9, consider the following statements:\nWhich of the statements given above is/are correct?\nWhich one of the following statements about Landsat 8 and Landsat 9 is correct?\nWhich one of the following correctly pairs a volcanic feature with how it can form?",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://clarityofconcept.com/api/media/file/989445ba-e799-44bd-bfa1-0b9e04a9e60c",
+          "label": ""
+        }
+      ],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "drafts/images/2026-12-06-5-landsat-9-captures-shiveluch-volcano-thr.jpg",
+      "image_note": "square crop, from 675px of source width (low resolution: upscaled, check sharpness)"
+    },
+    "score": 7.0,
+    "why": "Same Shiveluch Landsat 9 volcano image; strong eruption-scene visual with NASA source.",
+    "draft": {
+      "worth_posting": true,
+      "skip_reason": "",
+      "what_it_shows": "A Landsat 9 OLI-2 scene of Shiveluch volcano on Russia's Kamchatka Peninsula, captured on 8 November and published by NASA's Earth Observatory on 27 November. Cloud covers much of the mountain, but the summit area, caldera rim, part of the caldera and the lava dome are visible. The page does not say which band combination or colours were used.",
+      "uncertainties": [
+        "The credit field said NOT FOUND, but the page's own caption reads 'Lauren Dauphin / NASA Earth Observatory, using USGS Landsat data'. The credit line uses that caption, so please check it.",
+        "The link goes to Clarity UPSC, a UPSC exam-prep aggregator, not to NASA Earth Observatory. Look for the original NASA page and link to it instead if you can.",
+        "Image licence is not stated on the page. The caption mentions NASA media guidelines and says the image was cropped and resized.",
+        "Low-resolution image (675px source width, upscaled to 1080), so check sharpness before posting.",
+        "Band combination and what the colours mean are not stated, so the captions say nothing about them. The year of capture is not given either.",
+        "I could not see the image, so the captions rely on the page's description (caldera rim, lava dome, cloud cover)."
+      ],
+      "image_credit": "Image: Lauren Dauphin / NASA Earth Observatory, using USGS Landsat data",
+      "facebook": "One gap in the clouds let Landsat 9 record the summit of Shiveluch on Kamchatka.\n\nLandsat 9 acquired this OLI-2 scene on 8 November. Cloud hides much of the mountain, but the caldera rim, part of the caldera and the lava dome show through. Repeated dome growth and collapse can change the summit between passes.\n\nRead the source: https://clarityupsc.com/news/article/landsat-9-captures-shiveluch-volcano-through-a-break-in-the-clouds-4914\n\nImage: Lauren Dauphin / NASA Earth Observatory, using USGS Landsat data\n\n#Landsat #Volcano #Kamchatka #Shiveluch #Geoawesome",
+      "instagram": "Shiveluch's caldera rim and lava dome, caught through a hole in the cloud.\n\nLandsat 9 imaged the Kamchatka volcano with OLI-2 on 8 November, and NASA's Earth Observatory published the scene on 27 November. Most of the mountain is under cloud, but the summit area and part of the caldera, which is open to the south, are visible. A single clear pass is a baseline: later images show where the summit changes.\n\nSee the full story, link in bio.\n\nImage: Lauren Dauphin / NASA Earth Observatory, using USGS Landsat data\n\n#Geoawesome #Landsat9 #Volcano #Satellite #Kamchatka",
+      "x": "Landsat 9 found a gap in the cloud over Shiveluch, Kamchatka, on 8 November. Caldera rim and lava dome are visible.\nhttps://clarityupsc.com/news/article/landsat-9-captures-shiveluch-volcano-through-a-break-in-the-clouds-4914\nImage: Lauren Dauphin / NASA Earth Observatory, USGS Landsat data\n#Landsat #Volcano #Kamchatka #Geoawesome",
+      "alt_text": "Satellite image of Shiveluch volcano in Kamchatka, with cloud covering much of the mountain and the caldera rim and lava dome visible through a gap."
+    },
+    "problems": {},
+    "image_url": "https://raw.githubusercontent.com/walczakagh/geoawesome-social-agent/main/drafts/images/2026-12-06-5-landsat-9-captures-shiveluch-volcano-thr.jpg"
+  },
+  {
+    "item": {
+      "id": "https://bartduude-geoai-scene-analyzer.static.hf.space/index.html",
+      "source_id": "google_alerts_1",
+      "source_name": "Google Alerts #1",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "GeoAI Scene Analyzer",
+      "link": "https://bartduude-geoai-scene-analyzer.static.hf.space/index.html",
+      "published": "2026-12-05T02:52:53+00:00",
+      "summary": "ARIN 665 · GEOSPATIAL AI LAB. GeoAI Scene Analyzer. Satellite scene classification at standardized H3 spatial scales. EOxCloudless 2024 · CLIP ...",
+      "image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/spaces/bartduude/GeoAI-Scene-Analyzer.png",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "Ready. First analysis downloads model weights; no API key required.\nScores are relative to the five supplied candidate labels, not calibrated accuracy or physical land cover percentages. A mixed scene can still receive a single top label.\nPrepare 15 fixed H3 image chips, review and label them before inference, then run the 15 scale trials and 5 paired prompt comparisons. Existing manual results are not included in the separate batch CSV.\nExport before refreshing or closing the page. Reference labels are manual interpretations, not verified ground truth. Mixed/uncertain and unlabelled trials are excluded from agreement calculations.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [
+        {
+          "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/spaces/bartduude/GeoAI-Scene-Analyzer.png",
+          "label": ""
+        }
+      ],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "square crop, from 648px of source width (low resolution: upscaled, check sharpness)"
+    },
+    "score": 6.0,
+    "why": "Interactive satellite scene classifier on H3 cells; playable map tool, though no image given.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "Page is an interactive GeoAI tool (labelling and inference interface) with no stated map or image; the page text describes no striking visual, no image credit is given and the licence is not stated, so a caption would need guessing.",
+      "what_it_shows": "A web tool hosted on Hugging Face Spaces that scores image chips against five supplied candidate labels. Per the page text, it prepares 15 fixed H3 image chips and runs 15 scale trials and 5 paired prompt comparisons, with manual reference labels that are not verified ground truth. No sensor, place, date or visible map is described.",
+      "uncertainties": [
+        "No image credit on the page (IMAGE CREDIT: NOT FOUND) and no licence stated; source type is link_only",
+        "The visible content of the image is unknown: no place, sensor, date or colour meaning is given",
+        "Source image is low resolution (648px wide, upscaled for the square)",
+        "Page text says scores are relative to the five labels, not calibrated accuracy or land cover percentages",
+        "Tool author and whether it is a finished project or a demo are not stated"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://wfca.com/fire-map/detection/4e06a89c0bcc4602",
+      "source_id": "google_alerts_2",
+      "source_name": "Google Alerts #2",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Tracking fires in Dawson, Montana | WFCA Fire Map - Western Fire Chiefs Association",
+      "link": "https://wfca.com/fire-map/detection/4e06a89c0bcc4602",
+      "published": "2026-12-05T09:38:47+00:00",
+      "summary": "Green DeerStarted Jul 11 · Updated 1d ago. 3000 ft. MapLibre | © OpenStreetMap contributors · Protomaps. MenuOpen the menu and map settings. Fires ...",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "Tracking satellite fire detections in Dawson, Montana observed by VIIRS_NOAA20 covering 66.4 acres from 2 merged observations. View on WFCA's real-time fire map.",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 6.0,
+    "why": "Live wildfire tracker map; visual but mostly UI, fires from Montana.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image was found on the page, only a one-line text description of a fire detection (66.4 acres, VIIRS NOAA-20), so there is no striking visual to repost.",
+      "what_it_shows": "A WFCA Fire Map detection page for Dawson, Montana. It reports a satellite fire detection observed by VIIRS_NOAA20, covering 66.4 acres from 2 merged observations. No image, date of observation or colour legend is given.",
+      "uncertainties": [
+        "No image on the page, so there is nothing to make into a square",
+        "No image credit or licence stated, and the source is link-only",
+        "Observation date and time are not given (only the page's published timestamp)",
+        "Unclear whether the detection is a wildfire, a prescribed burn or agricultural burning",
+        "Which Dawson (county or town) in Montana is not specified"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  },
+  {
+    "item": {
+      "id": "https://observablehq.com/@jcolot/sun-and-eclipse-shading-on-a-map-libre-globe",
+      "source_id": "google_alerts_2",
+      "source_name": "Google Alerts #2",
+      "source_type": "alerts",
+      "licence": "link_only",
+      "title": "Sun and eclipse shading on a MapLibre globe | Julien Colot - Observable Notebooks",
+      "link": "https://observablehq.com/@jcolot/sun-and-eclipse-shading-on-a-map-libre-globe",
+      "published": "2026-12-05T11:53:37+00:00",
+      "summary": "The total solar eclipse of 2 August 2027, computed per pixel, as done on MapTheSun: day, night and twilight from the sun's altitude, ...",
+      "image_url": "",
+      "credit_hint": "",
+      "source_tag": "",
+      "page_text": "The total solar eclipse of 2 August 2027, computed per pixel, as done on MapTheSun: day, night and twilight from the sun's altitude, ...",
+      "image_credit": "",
+      "image_licence": "",
+      "extra_images": [],
+      "images": [],
+      "alt_images": [],
+      "origin_url": "",
+      "fetch_page": true,
+      "square_path": "",
+      "image_note": "no image found on the page"
+    },
+    "score": 6.0,
+    "why": "Striking globe shading of the 2027 eclipse terminator; a clever geo visual.",
+    "draft": {
+      "worth_posting": false,
+      "skip_reason": "No image was found on the page and the page text is only a one-line teaser, so there is no visual to post and a caption would require guessing.",
+      "what_it_shows": "An Observable notebook by Julien Colot on sun and eclipse shading on a MapLibre globe. The teaser says it computes the total solar eclipse of 2 August 2027 per pixel, with day, night and twilight derived from the sun's altitude, as done on MapTheSun. No image, colour scheme or other details are given.",
+      "uncertainties": [
+        "No image found on the page, so there is nothing to make a square from",
+        "Page text is truncated after 'sun's altitude', so the rest of the method is unknown",
+        "No image credit or licence stated; source is link_only reuse",
+        "Unclear whether the notebook has an interactive map the reader can use (scrubbing time, rotating the globe); the teaser does not say",
+        "Colour scheme and what the shading shows for the eclipse are not described",
+        "Page is a Google Alerts hit, so check the notebook directly for a screenshot-worthy view before reconsidering"
+      ],
+      "image_credit": "",
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "alt_text": ""
+    },
+    "problems": {},
+    "image_url": ""
+  }
+]
